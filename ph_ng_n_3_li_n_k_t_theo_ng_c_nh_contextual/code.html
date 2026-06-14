@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tain Ka | Service Excellence Reimagined</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f9f9f9",
+                    "secondary-fixed": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "tertiary": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "primary": "#98443e",
+                    "on-background": "#1a1c1c",
+                    "surface-container-high": "#e8e8e8",
+                    "outline": "#887270",
+                    "error": "#ba1a1a",
+                    "primary-container": "#f28b82",
+                    "on-primary-container": "#6d2420",
+                    "primary-fixed": "#ffdad6",
+                    "outline-variant": "#dbc1be",
+                    "surface-bright": "#f9f9f9",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-fixed": "#e4e2e2",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#3f0204",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "secondary": "#5d5f5f",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "inverse-surface": "#2f3131",
+                    "on-secondary-container": "#616363",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-surface-variant": "#554240",
+                    "surface-container": "#eeeeee",
+                    "tertiary-container": "#a8a7a7",
+                    "secondary-container": "#dfe0e0",
+                    "on-secondary-fixed-variant": "#454747",
+                    "surface-tint": "#98443e",
+                    "surface-container-low": "#f3f3f3",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-tertiary-container": "#3d3d3d",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#ffb3ac",
+                    "on-primary-fixed-variant": "#7a2e29",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-highest": "#e2e2e2",
+                    "background": "#f9f9f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-tablet": "32px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .soft-card-shadow {
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.04);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 70% 30%, #ffdad6 0%, #f9f9f9 70%);
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 glass-nav shadow-[0px_4px_20px_rgba(0,0,0,0.04)] transition-all ease-in-out duration-300 h-20">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-full w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-primary tracking-tight font-bold">Tain Ka</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary hover:scale-105 transition-transform duration-200" href="#">Home</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary hover:scale-105 transition-transform duration-200" href="#services">Services</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary hover:scale-105 transition-transform duration-200" href="#pricing">Pricing</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary hover:scale-105 transition-transform duration-200" href="#comparison">Comparison</a>
+</nav>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-label-md text-label-md hover:scale-105 transition-transform duration-200">
+                Get Started
+            </button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="hero-gradient min-h-[870px] flex flex-col justify-center items-center text-center px-margin-mobile md:px-margin-desktop py-20 overflow-hidden relative">
+<div class="max-w-4xl z-10">
+<h1 class="font-display text-display mb-6 animate-fade-in-up">
+                    Quality management that feels like a <span class="text-primary italic">breath of fresh air.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary mb-10 max-w-2xl mx-auto">
+                    Tain Ka bridges the gap between high-end service quality and human connection. Designed for the 2026 landscape of streamlined excellence.
+                </p>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="bg-primary text-on-primary px-margin-tablet py-4 rounded-xl font-label-md text-label-md hover:scale-105 transition-transform duration-200 shadow-lg">
+                        Start Your Journey
+                    </button>
+<button class="bg-surface-container-lowest text-primary border border-primary-container px-margin-tablet py-4 rounded-xl font-label-md text-label-md hover:scale-105 transition-transform duration-200">
+                        Watch Demo
+                    </button>
+</div>
+</div>
+<!-- Floating Abstract Image -->
+<div class="mt-16 w-full max-w-5xl rounded-2xl overflow-hidden soft-card-shadow rotate-1 hover:rotate-0 transition-transform duration-700">
+<img alt="Dashboard Preview" class="w-full h-auto object-cover aspect-video" data-alt="A clean and modern digital dashboard displayed on a high-resolution screen within a bright, airy home office. The interface features soft pastel red accents and ample whitespace, showcasing elegant data visualizations and quality management tools. The lighting is natural and warm, coming from a nearby window, creating a serene and productive atmosphere in a soft minimalist style. The overall mood is organized, professional, and tranquil." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfplOUQ8BHP-ZskDKTGj1R1y34pthmuHywCifudCuJ4h3PaA0sz_3ZCpbBQ8un8htB5DUmn3QTLsGbaePvP8sLFWMHJHGtbFKzuT5VOpd6ym_1cFPeE22HgN0u94jcntmgFI5-6z8Z3N6e5lk5LZkPW4WmnE5Svov55i1LfzxQx2IZ36blGpLSQht3QftFNcSYkPY5E5vfmDTv9bqgErTn2Zqs-m6aDMt6ylo0ZYPUxidLuf1z94C9-0fHYXKDjsZ6CyH4KsQW-xWO"/>
+</div>
+</section>
+<!-- Services Contextual Section -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-widest mb-4 block">Core Capabilities</span>
+<h2 class="font-headline-lg text-headline-lg mb-4">Precision-engineered services for the modern creator.</h2>
+</div>
+<a class="group flex items-center gap-2 text-primary font-label-md text-label-md" href="#services-full">
+                        Explore all services 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto md:h-[600px]">
+<div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-xl soft-card-shadow flex flex-col justify-between overflow-hidden relative group">
+<div class="z-10">
+<h3 class="font-headline-md text-headline-md mb-2">Automated Quality Audits</h3>
+<p class="font-body-md text-body-md text-secondary max-w-sm">Never miss a detail with our AI-driven oversight that ensures every service meets your highest standards.</p>
+</div>
+<div class="absolute -bottom-10 -right-10 w-2/3 opacity-20 group-hover:opacity-40 transition-opacity">
+<img alt="Tech Abstract" class="w-full h-full object-cover rounded-full" data-alt="Close up of a futuristic holographic interface displaying complex data streams and geometric patterns. The color scheme is dominated by soft whites and subtle pastel reds, reflecting a clean tech-natural aesthetic. The lighting is diffused and professional, evoking a sense of high-end quality management and advanced automation. The composition is artistic and minimalist, emphasizing clarity and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu1L9luEZxFR1jCRxgg0wf_tJR4iKflzYN8O2Qnhe_CnlyOXDO-zTCQpRG6dB8lPn6UbRIP5NcIP_noLjVkrzK7VZYo9K9-UP4t2ynlq1pSxSmU3s1ihZ9qSq-S0UONtrruQnJbrxU6kMOzk6fB6kT1OoSUMwO7Jp1RyiWOAZZMAqLTzuzyfMp0I46KSNXP_hpYYxT624aqGjBQjiCokVHmNzyRNVkkcjEWkACpKkimdQiJGBwDDf149U2eQ4lET-GwVZAnceGxkTa"/>
+</div>
+<div class="z-10 flex gap-4 mt-8">
+<span class="bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full text-label-sm">Active</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm">Real-time</span>
+</div>
+</div>
+<div class="md:col-span-4 bg-primary p-8 rounded-xl soft-card-shadow flex flex-col justify-center text-on-primary">
+<span class="material-symbols-outlined text-4xl mb-6">insights</span>
+<h3 class="font-headline-md text-headline-md mb-4">Sentiment Intelligence</h3>
+<p class="font-body-md text-body-md opacity-90">Deep human connection analysis that translates feedback into actionable growth steps.</p>
+<button class="mt-8 border border-white/30 hover:bg-white/10 px-6 py-2 rounded-lg transition-colors w-max">Learn More</button>
+</div>
+<div class="md:col-span-4 bg-surface-container-high p-8 rounded-xl flex flex-col justify-between">
+<h3 class="font-headline-md text-headline-md">Global Scale</h3>
+<p class="font-body-md text-body-md text-secondary">Manage cross-border service excellence without the friction of local compliance.</p>
+</div>
+<div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-xl soft-card-shadow flex items-center gap-8">
+<div class="flex-1">
+<h3 class="font-headline-md text-headline-md mb-2">Service Lifecycle Tracking</h3>
+<p class="font-body-md text-body-md text-secondary">A visual roadmap for every interaction your brand makes, from first contact to lasting loyalty.</p>
+</div>
+<div class="hidden sm:block w-32 h-32 bg-primary-container/20 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1">hub</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Contextual Section -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop overflow-hidden bg-surface-container-low" id="pricing">
+<div class="max-w-container-max mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-widest mb-4 block">Scalable Growth</span>
+<h2 class="font-headline-lg text-headline-lg mb-6">Pricing that grows with your vision.</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-8">
+                        Whether you are a solo creator or a global enterprise, Tain Ka offers flexible structures that prioritize your expansion. No hidden fees, just pure service excellence.
+                    </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Unlimited Service Workflows</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Real-time Quality Dashboards</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">24/7 Priority Concierge Support</span>
+</li>
+</ul>
+<a class="inline-block bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md text-label-md hover:scale-105 transition-transform duration-200" href="#pricing-detail">
+                        View Detailed Pricing
+                    </a>
+</div>
+<!-- Featured Price Card -->
+<div class="w-full max-w-md bg-surface-container-lowest p-10 rounded-2xl soft-card-shadow relative">
+<div class="absolute -top-4 right-8 bg-primary text-on-primary px-4 py-1 rounded-full text-label-sm">Most Popular</div>
+<h3 class="font-headline-md text-headline-md mb-2">Professional</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-bold">$129</span>
+<span class="text-secondary font-body-md">/month</span>
+</div>
+<div class="space-y-6">
+<div class="h-1 bg-primary-container/20 w-full rounded-full">
+<div class="h-full bg-primary w-2/3 rounded-full"></div>
+</div>
+<p class="font-body-sm text-label-sm text-secondary">Ideal for established businesses managing 10+ active services.</p>
+<button class="w-full py-4 rounded-xl border border-primary text-primary hover:bg-primary hover:text-on-primary transition-all font-label-md text-label-md">
+                            Get Professional Now
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparison Contextual Section -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop" id="comparison">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-headline-lg text-headline-lg mb-4">Why Tain Ka leads the way.</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto">Compare our fluid design and natural-tech philosophy against the standard corporate alternatives.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Conventional Card -->
+<div class="p-10 border border-outline-variant rounded-xl opacity-60">
+<h4 class="font-label-md text-label-md text-secondary mb-6 uppercase">Standard Solutions</h4>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-error">close</span>
+<div>
+<h5 class="font-headline-md text-headline-md text-sm mb-1">Fragmented UI</h5>
+<p class="text-secondary text-sm">Cluttered dashboards that require extensive training to navigate.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-error">close</span>
+<div>
+<h5 class="font-headline-md text-headline-md text-sm mb-1">Cold Automation</h5>
+<p class="text-secondary text-sm">Mechanical responses that alienate your high-end clientele.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tain Ka Card -->
+<div class="p-10 bg-white soft-card-shadow rounded-xl border-t-4 border-primary relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-5">
+<span class="material-symbols-outlined text-9xl">verified</span>
+</div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase">The Tain Ka Way</h4>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1">check_circle</span>
+<div>
+<h5 class="font-headline-md text-headline-md text-sm mb-1">Soft Minimalist Interface</h5>
+<p class="text-secondary text-sm">A calm environment that reduces cognitive load and increases focus.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1">check_circle</span>
+<div>
+<h5 class="font-headline-md text-headline-md text-sm mb-1">Empathetic Insights</h5>
+<p class="text-secondary text-sm">AI that understands tone, nuance, and human expectation.</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<a class="text-primary font-label-md flex items-center gap-2 hover:underline" href="#full-comparison">
+                                Read the full comparison study <span class="material-symbols-outlined">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop bg-primary text-on-primary">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="font-display text-display mb-8">Ready to elevate your service quality?</h2>
+<p class="font-body-lg text-body-lg opacity-80 mb-12">Join over 2,500 premium brands that have already transitioned to the Tain Ka ecosystem.</p>
+<div class="flex flex-wrap justify-center gap-6">
+<button class="bg-white text-primary px-10 py-4 rounded-xl font-headline-md text-headline-md hover:scale-105 transition-transform duration-200">
+                        Get Started Now
+                    </button>
+<button class="bg-transparent border border-white/40 text-on-primary px-10 py-4 rounded-xl font-headline-md text-headline-md hover:bg-white/10 transition-colors">
+                        Book a Consultation
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-high dark:bg-surface-container-highest border-t border-outline-variant">
+<div class="flex flex-col items-center justify-center space-y-6 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary font-bold">Tain Ka</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Support</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+</nav>
+<div class="font-body-md text-body-md text-secondary opacity-60">
+                © 2026 Tain Ka. Quality Management Reimagined.
+            </div>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector('header');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('h-16', 'shadow-md');
+                    header.classList.remove('h-20', 'shadow-sm');
+                } else {
+                    header.classList.add('h-20', 'shadow-sm');
+                    header.classList.remove('h-16', 'shadow-md');
+                }
+            });
+
+            // Smooth parallax effect for hero image
+            window.addEventListener('mousemove', (e) => {
+                const img = document.querySelector('.hero-gradient img');
+                if (img) {
+                    const moveX = (e.clientX - window.innerWidth / 2) / 50;
+                    const moveY = (e.clientY - window.innerHeight / 2) / 50;
+                    img.style.transform = `translate(${moveX}px, ${moveY}px)`;
+                }
+            });
+        });
+    </script>
+</body></html>

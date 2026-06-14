@@ -1,0 +1,338 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Tain Ka | Quản trị Chất lượng Toàn diện</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#98443e",
+                      "background": "#f9f9f9",
+                      "surface-container": "#eeeeee",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "surface-container-low": "#f3f3f3",
+                      "primary-fixed-dim": "#ffb3ac",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-container": "#6d2420",
+                      "surface-bright": "#f9f9f9",
+                      "on-primary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "primary-fixed": "#ffdad6",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "secondary-fixed": "#e2e2e2",
+                      "on-primary-fixed-variant": "#7a2e29",
+                      "surface-variant": "#e2e2e2",
+                      "surface-container-high": "#e8e8e8",
+                      "on-tertiary-container": "#3d3d3d",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#dbc1be",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "surface": "#f9f9f9",
+                      "secondary": "#5d5f5f",
+                      "inverse-primary": "#ffb3ac",
+                      "tertiary": "#5e5e5e",
+                      "surface-dim": "#dadada",
+                      "tertiary-fixed": "#e4e2e2",
+                      "primary-container": "#f28b82",
+                      "inverse-surface": "#2f3131",
+                      "on-surface": "#1a1c1c",
+                      "surface-tint": "#98443e",
+                      "tertiary-container": "#a8a7a7",
+                      "on-secondary-fixed-variant": "#454747",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "on-primary-fixed": "#3f0204",
+                      "on-background": "#1a1c1c",
+                      "secondary-container": "#dfe0e0",
+                      "outline": "#887270",
+                      "on-secondary-container": "#616363",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#554240",
+                      "on-error": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "margin-tablet": "32px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "display": ["Plus Jakarta Sans"],
+                      "headline-lg-mobile": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav {
+            border-bottom: 2px solid #98443e;
+            color: #98443e;
+            font-weight: 700;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            overflow-x: hidden;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 sticky z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display text-headline-md font-bold text-primary dark:text-primary-fixed-dim"><img alt="Tain Ka Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDcX4lzhwKdqz1D6cQSpM54rS0f7TyjBnUjZLoJq3KfbWN14YC6qpSTqsiZy_v0cVLE6J0bUvroWyt4I-Vm4Q-PXGh0kjuJy89jy9OZYT1TWnkAbaN8DYcF9m2sW71edflRrmxQCtOoBFTUmVPvyyjNwRldgVf8Ttl87gcyMN4nHRRPU2eo983sjgunNXun4TOhaXFuoewvRm87hin2lBL4gIhJtC6UFGpzimsu7CQEiR_UVO9xk2i15nhXnEFt7V83RJaxdAJJJYF"></div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-secondary dark:text-secondary-fixed font-medium hover:text-primary transition-colors hover:scale-105 duration-200" href="#">Home</a>
+<a class="text-secondary dark:text-secondary-fixed font-medium hover:text-primary transition-colors hover:scale-105 duration-200" href="#">Menu</a>
+<a class="text-secondary dark:text-secondary-fixed font-medium hover:text-primary transition-colors hover:scale-105 duration-200" href="#">Content</a>
+<a class="text-secondary dark:text-secondary-fixed font-medium hover:text-primary transition-colors hover:scale-105 duration-200" href="#">Operations</a>
+<a class="text-secondary dark:text-secondary-fixed font-medium hover:text-primary transition-colors hover:scale-105 duration-200" href="#">Setup</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold pb-1 transition-colors" href="#">Quality Management</a>
+</div>
+<a class="bg-primary text-on-primary px-8 py-3 rounded-xl font-semibold hover:scale-105 transition-transform duration-200 active:scale-95 inline-block" href="{{DATA:SCREEN:SCREEN_18}}">Contact</a>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-20 pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center transition-all duration-1000 opacity-100 translate-y-0">
+<div class="z-10 order-2 lg:order-1">
+<span class="inline-block px-4 py-1.5 bg-primary-container/20 text-primary font-bold text-label-sm rounded-full mb-6 uppercase tracking-wider">Hệ Thống 2026</span>
+<h1 class="font-display text-headline-lg-mobile md:text-display text-on-background mb-6 leading-tight">
+                        Giải Pháp Quản Trị <br> <span class="text-primary">Chất Lượng</span> Toàn Diện
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-10 max-w-xl">
+                        Nâng tầm doanh nghiệp của bạn với quy trình vận hành chuẩn mực, chuyên nghiệp và tuân thủ tuyệt đối các quy định pháp lý hiện hành.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-on-primary px-10 py-4 rounded-xl font-bold text-body-md hover:scale-105 transition-all shadow-lg active:scale-95 text-center" href="{{DATA:SCREEN:SCREEN_18}}">Tư vấn tuân thủ ngay</a>
+<button class="bg-surface-container-low text-secondary border border-outline-variant px-10 py-4 rounded-xl font-bold text-body-md hover:bg-surface-container-high transition-all active:scale-95">
+                            Tìm hiểu thêm
+                        </button>
+</div>
+</div>
+<div class="order-1 lg:order-2 flex justify-center">
+<div class="relative w-full max-w-2xl group">
+<div class="absolute -inset-4 bg-primary-container/10 rounded-[2rem] blur-3xl group-hover:bg-primary-container/20 transition-all duration-700"></div>
+<img alt="Professional Quality Management Dashboard" class="relative w-full rounded-[2rem] shadow-[0px_20px_50px_rgba(152,68,62,0.12)] border border-white/50 transition-transform duration-500 hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA9hXb_hkdMyIJGr5C7MZc-kzccj0y8U0A8Cok7kZhqhQ0c0AqOaKkjcvj9PnjNuIZVOYQ2R90mqP0aKt7YJ8UCrNtgbE4kP4EJCjqXP_yDyCPRbZYfELIUH4l4kDgg4ix1bxEEzQUiNLIk8tywLdraDWrVIM-XK5sGW1PcDLnG8IuMUtZdmpoTHJv-QgSYeBFKVBAnnYq2vCOJ7nHmh9dzgA4r3puaHqtQ-vCOejv4_0qGUVr3pdUqke8nTc8nk9nWkMxwqCnEyYi">
+</div>
+</div>
+</div>
+</section>
+<!-- Core Pillars Section (Bento Grid) -->
+<section class="bg-surface-container-low/50 py-24 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto transition-all duration-1000 opacity-100 translate-y-0">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">Các Trụ Cột Cốt Lõi</h2>
+<p class="text-secondary font-body-md max-w-2xl mx-auto">Nền tảng vững chắc giúp doanh nghiệp tối ưu hóa quy trình và duy trì tiêu chuẩn chất lượng cao nhất.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card QA -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0px_10px_30px_rgba(0,0,0,0.06)] transition-all duration-300 border border-white">
+<div class="w-16 h-16 mb-6 flex items-center justify-center">
+<img alt="Quality Assurance Icon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzb-_fdBtR-MxeogwxPnRTULN59jnFK-hL53wVD4FH8grGVBDfsEpuqYAqWKQgUUkcMpkQGfxh_Ee1XYjl9h0fpkd-LstKGiRT-tbD4jliXJqCcjYPdsrOOCuXTapxq-uss7itKgXPFG3cfLzRQnh_ZeKYzAp2vq17OKbDG61RjtWVIe7XxLM55R5Cbfh4dAbtY5IGHQfPzcF4QzYl85Q-K5fp26ibNElohbuBXXy0ag-bC2r765a7SF-toJ_b6fDGKTCuK5kEG34">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Quality Assurance</h3>
+<p class="text-secondary font-body-md">Xây dựng hệ thống và quy trình để đảm bảo sản phẩm đạt chuẩn ngay từ khâu đầu tiên.</p>
+</div>
+<!-- Card QC -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0px_10px_30px_rgba(0,0,0,0.06)] transition-all duration-300 border border-white mt-0 md:mt-8 lg:mt-0">
+<div class="w-16 h-16 mb-6 flex items-center justify-center">
+<img alt="Quality Control Icon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzb-_fdBtR-MxeogwxPnRTULN59jnFK-hL53wVD4FH8grGVBDfsEpuqYAqWKQgUUkcMpkQGfxh_Ee1XYjl9h0fpkd-LstKGiRT-tbD4jliXJqCcjYPdsrOOCuXTapxq-uss7itKgXPFG3cfLzRQnh_ZeKYzAp2vq17OKbDG61RjtWVIe7XxLM55R5Cbfh4dAbtY5IGHQfPzcF4QzYl85Q-K5fp26ibNElohbuBXXy0ag-bC2r765a7SF-toJ_b6fDGKTCuK5kEG34">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Quality Control</h3>
+<p class="text-secondary font-body-md">Kiểm tra và đánh giá trực tiếp để loại bỏ các sai sót và duy trì tính nhất quán của dịch vụ.</p>
+</div>
+<!-- Card TQM -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0px_10px_30px_rgba(0,0,0,0.06)] transition-all duration-300 border border-white">
+<div class="w-16 h-16 mb-6 flex items-center justify-center">
+<img alt="Total Quality Management Icon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzb-_fdBtR-MxeogwxPnRTULN59jnFK-hL53wVD4FH8grGVBDfsEpuqYAqWKQgUUkcMpkQGfxh_Ee1XYjl9h0fpkd-LstKGiRT-tbD4jliXJqCcjYPdsrOOCuXTapxq-uss7itKgXPFG3cfLzRQnh_ZeKYzAp2vq17OKbDG61RjtWVIe7XxLM55R5Cbfh4dAbtY5IGHQfPzcF4QzYl85Q-K5fp26ibNElohbuBXXy0ag-bC2r765a7SF-toJ_b6fDGKTCuK5kEG34">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">TQM</h3>
+<p class="text-secondary font-body-md">Quản trị chất lượng toàn diện với sự tham gia của mọi thành viên trong tổ chức.</p>
+</div>
+<!-- Card PDCA -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0px_10px_30px_rgba(0,0,0,0.06)] transition-all duration-300 border border-white mt-0 md:mt-8 lg:mt-0">
+<div class="w-16 h-16 mb-6 flex items-center justify-center">
+<img alt="PDCA Cycle Icon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzb-_fdBtR-MxeogwxPnRTULN59jnFK-hL53wVD4FH8grGVBDfsEpuqYAqWKQgUUkcMpkQGfxh_Ee1XYjl9h0fpkd-LstKGiRT-tbD4jliXJqCcjYPdsrOOCuXTapxq-uss7itKgXPFG3cfLzRQnh_ZeKYzAp2vq17OKbDG61RjtWVIe7XxLM55R5Cbfh4dAbtY5IGHQfPzcF4QzYl85Q-K5fp26ibNElohbuBXXy0ag-bC2r765a7SF-toJ_b6fDGKTCuK5kEG34">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Chu trình PDCA</h3>
+<p class="text-secondary font-body-md">Lập kế hoạch, Thực hiện, Kiểm tra và Hành động để cải tiến không ngừng mỗi ngày.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Food Safety Compliance Section -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col lg:flex-row gap-20 items-center transition-all duration-1000 opacity-100 translate-y-0">
+<div class="lg:w-1/2">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-8 leading-tight">Tuân Thủ Vệ Sinh <br><span class="text-primary-container text-primary">An Toàn Thực Phẩm</span></h2>
+<div class="space-y-6">
+<div class="flex gap-4 items-start p-6 rounded-xl bg-white shadow-sm border border-surface-container-high hover:border-primary-container transition-colors cursor-default">
+<div class="bg-primary-container/20 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div>
+<h4 class="font-bold text-body-lg text-on-surface mb-1">Hồ sơ 3 bước</h4>
+<p class="text-secondary text-body-md">Hệ thống hóa quy trình từ Tiếp nhận - Chế biến - Phục vụ một cách khoa học.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start p-6 rounded-xl bg-white shadow-sm border border-surface-container-high hover:border-primary-container transition-colors cursor-default">
+<div class="bg-primary-container/20 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h4 class="font-bold text-body-lg text-on-surface mb-1">Chứng từ VSATTP</h4>
+<p class="text-secondary text-body-md">Hỗ trợ hoàn thiện pháp lý và các chứng nhận cần thiết cho hoạt động kinh doanh.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start p-6 rounded-xl bg-white shadow-sm border border-surface-container-high hover:border-primary-container transition-colors cursor-default">
+<div class="bg-primary-container/20 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<div>
+<h4 class="font-bold text-body-lg text-on-surface mb-1">Hồ sơ lưu mẫu</h4>
+<p class="text-secondary text-body-md">Thiết lập quy trình lưu mẫu thực phẩm đúng tiêu chuẩn, đảm bảo an toàn truy xuất.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start p-6 rounded-xl bg-white shadow-sm border border-surface-container-high hover:border-primary-container transition-colors cursor-default">
+<div class="bg-primary-container/20 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<h4 class="font-bold text-body-lg text-on-surface mb-1">Kiểm soát chất lượng trực tiếp</h4>
+<p class="text-secondary text-body-md">Giám sát thực tế định kỳ, phát hiện và khắc phục rủi ro ngay tại điểm nóng.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="aspect-square bg-gradient-to-br from-primary-container/30 to-surface-container rounded-full absolute -top-10 -right-10 w-full blur-2xl -z-10 opacity-50"></div>
+<img class="rounded-3xl shadow-2xl object-cover h-[600px] w-full" data-alt="A clean high-end commercial kitchen with professional staff wearing sterile white uniforms and hairnets. They are conducting a systematic food safety check with digital tablets. The environment is bright, clinical yet warm, with soft pink and pastel red brand accents integrated into the workspace. The atmosphere is focused on quality and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJHBh9nBYhHu2t7H64KI8zha3yqwsRxGiFvbibuOV0_z1SAr-ghqQ9v_z-fDO1_l_gzlRyyUnT0i8VKmB_WQDCi6mv3IJmvcWsULen87CcLUAmiFndvjHnOov6gfGDr-p4YT6NiQcG1veV41GiLrGAWZhCY15eNJC35dTqwg1Azfn2xA3uppbrMaIpQyElrvGeyjH2Qw4Nx35o7DwUcwOGylF5jAf5PXogPxkIhuJ8tZvVLSLC1ck9YM4Z99dAeWithxQoMht257xv">
+</div>
+</div>
+</section>
+<!-- Legal Warning Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest">
+<div class="max-w-4xl mx-auto transition-all duration-1000 opacity-100 translate-y-0">
+<div class="relative overflow-hidden bg-white border-2 border-error p-10 md:p-16 rounded-[2.5rem] shadow-[0px_20px_60px_rgba(186,26,26,0.1)] group">
+<div class="absolute top-0 right-0 p-8 text-error/10">
+<span class="material-symbols-outlined !text-9xl rotate-12">warning</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-4 mb-8">
+<div class="bg-error text-on-error p-3 rounded-xl">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-error">Cảnh báo Pháp lý</h3>
+</div>
+<p class="font-body-lg text-on-surface mb-8 leading-relaxed">
+                            Vi phạm quy định về An toàn thực phẩm có thể dẫn đến mức phạt hành chính lên đến <span class="font-bold text-error">hàng trăm triệu đồng</span> hoặc <span class="font-bold text-error">đình chỉ hoạt động hoàn toàn</span> theo quy định tại <span class="underline decoration-error/30 underline-offset-4 font-semibold">Nghị định 115/2018/NĐ-CP</span>.
+                        </p>
+<p class="text-secondary font-body-md border-l-4 border-error/20 pl-6 py-2">
+                            Đừng để sự thiếu sót trong quản trị chất lượng phá hủy uy tín và sự nghiệp kinh doanh mà bạn đã dày công xây dựng. Sự tuân thủ là nền tảng của sự trường tồn.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop text-center max-w-container-max mx-auto relative overflow-hidden">
+<div class="absolute inset-0 -z-10 transition-all duration-1000 opacity-100 translate-y-0">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary-container/10 rounded-full blur-[120px]"></div>
+</div>
+<h2 class="font-display text-headline-lg-mobile md:text-display mb-8">Sẵn sàng để chuẩn hóa chất lượng?</h2>
+<p class="text-body-lg text-secondary mb-12 max-w-2xl mx-auto">Đội ngũ chuyên gia của Tain Ka luôn sẵn sàng đồng hành cùng bạn trên con đường xây dựng hệ thống quản trị chất lượng đạt chuẩn quốc tế.</p>
+<a class="bg-primary text-on-primary px-16 py-5 rounded-2xl font-bold text-headline-md hover:scale-105 transition-all shadow-[0px_10px_40px_rgba(152,68,62,0.3)] active:scale-95 group flex items-center gap-4 mx-auto justify-center" href="{{DATA:SCREEN:SCREEN_18}}">Tư vấn tuân thủ ngay <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-dim full-width rounded-t-xl shadow-[0px_-4px_20px_rgba(0,0,0,0.02)]">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-display text-headline-md font-semibold text-primary dark:text-primary-fixed-dim"><img alt="Tain Ka Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDcX4lzhwKdqz1D6cQSpM54rS0f7TyjBnUjZLoJq3KfbWN14YC6qpSTqsiZy_v0cVLE6J0bUvroWyt4I-Vm4Q-PXGh0kjuJy89jy9OZYT1TWnkAbaN8DYcF9m2sW71edflRrmxQCtOoBFTUmVPvyyjNwRldgVf8Ttl87gcyMN4nHRRPU2eo983sjgunNXun4TOhaXFuoewvRm87hin2lBL4gIhJtC6UFGpzimsu7CQEiR_UVO9xk2i15nhXnEFt7V83RJaxdAJJJYF"></div>
+<p class="text-secondary dark:text-on-surface-variant font-body-md max-w-xs">
+                    Kiến tạo chuẩn mực, định hình tương lai trong ngành quản trị chất lượng dịch vụ và sản phẩm.
+                </p>
+<div class="text-secondary-fixed-variant dark:text-on-surface-variant font-body-md">
+                    © 2026 Tain Ka. All rights reserved.
+                </div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<span class="font-bold text-on-surface">Công ty</span>
+<a class="text-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-bold text-on-surface">Tài liệu</span>
+<a class="text-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Operations Guide</a>
+<a class="text-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Quality Standards</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+
+
+</body></html>

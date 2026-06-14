@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Tain Ka — Đồng hành cùng sự phát triển bền vững của bạn</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface-variant": "#554240",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#dadada",
+                    "secondary-container": "#dfe0e0",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-primary": "#ffffff",
+                    "background": "#f9f9f9",
+                    "tertiary-container": "#a8a7a7",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#e4e2e2",
+                    "inverse-surface": "#2f3131",
+                    "inverse-primary": "#ffb3ac",
+                    "surface-tint": "#98443e",
+                    "on-surface": "#1a1c1c",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-primary-fixed-variant": "#7a2e29",
+                    "on-primary-container": "#6d2420",
+                    "surface-container": "#eeeeee",
+                    "on-secondary-container": "#616363",
+                    "secondary": "#5d5f5f",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "on-primary-fixed": "#3f0204",
+                    "primary-fixed": "#ffdad6",
+                    "outline-variant": "#dbc1be",
+                    "surface-bright": "#f9f9f9",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "primary-container": "#f28b82",
+                    "primary": "#98443e",
+                    "surface": "#f9f9f9",
+                    "outline": "#887270",
+                    "tertiary": "#5e5e5e",
+                    "on-tertiary-container": "#3d3d3d",
+                    "secondary-fixed": "#e2e2e2",
+                    "on-background": "#1a1c1c",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "margin-tablet": "32px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(249, 249, 249, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .card-shadow {
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.04);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .active-dot {
+            position: relative;
+        }
+        .active-dot::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: #98443e;
+        }
+        .drawer-transition {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-nav shadow-sm flex justify-between items-center px-margin-mobile h-16">
+<button class="text-primary active:scale-95 transition-all duration-150" id="menuButton">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+<div class="flex items-center gap-2">
+<img alt="Tain Ka Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/AP1WRLvDLlx5jPgpDkdXPSlDvZ9m-Jq_qStvxVovgSgt2TK0HP5BDkn2zGSSvf_wPesgyRmWQe8goXQNqHtxi76XoZ2lRD48MHGOSf3GPOdJIMpJfxsRQjt9Ms1Y4Xbewz7ocpFKhghtZdC6h0BS5AZxvbNc2qecS7AitZzqJH0FqUe6uEDsQ78HilY50Ph6hPM_OekZgBtbghgg1U5oSGSO0ZhfkXXeHRBYch84uYVINFnObXTJHXSXTmrss8c"/>
+<span class="font-headline-md text-headline-md font-bold text-primary">Tain Ka</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User profile avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHehribxb_pwn91zoWBilJHtK38bdfIECSt0MexfK-tSh317G-LOqbVYWPBs_EC-wygvgWrqOUHwGQuP8Ay_wSk_CAmtOLgHMt040d1LTO4o4AapPYRWGx3N8lCyFkN46ZhY5wWfJkyCt0sfzJPQseXd49gMHiH6r5A9fN1M80aiYyd5hEIF6TKM8IWCMVsvHvwQe0wHpVds-Svhz5xgXmOAzdGI9RQLUJc0E5FwWtemQsNgMa2Us4xFJAUbcz7vXgYtwXn6nXNIbP"/>
+</div>
+</header>
+<!-- NavigationDrawer (Overlay) -->
+<div class="fixed inset-0 bg-black/40 z-[59] hidden opacity-0 transition-opacity duration-300" id="drawerOverlay"></div>
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col h-screen w-72 rounded-r-xl bg-surface-container-lowest shadow-xl drawer-transition -translate-x-full" id="navDrawer">
+<div class="p-6 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container">business_center</span>
+</div>
+<div>
+<h3 class="font-headline-md text-label-md font-bold text-on-surface">Professional Dashboard</h3>
+<p class="text-label-sm text-on-surface-variant">Manage your quality</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="bg-primary-container text-on-primary-container rounded-xl px-4 py-3 flex items-center gap-3 active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md">Home</span>
+</a>
+<a class="text-on-surface-variant px-4 py-3 hover:bg-surface-variant/50 rounded-xl flex items-center gap-3 active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">business_center</span>
+<span class="font-label-md">Services</span>
+</a>
+<a class="text-on-surface-variant px-4 py-3 hover:bg-surface-variant/50 rounded-xl flex items-center gap-3 active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<span class="font-label-md">Consultations</span>
+</a>
+<a class="text-on-surface-variant px-4 py-3 hover:bg-surface-variant/50 rounded-xl flex items-center gap-3 active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">folder_shared</span>
+<span class="font-label-md">My Projects</span>
+</a>
+<a class="text-on-surface-variant px-4 py-3 hover:bg-surface-variant/50 rounded-xl flex items-center gap-3 active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md">Settings</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto p-6 border-t border-surface-variant">
+<p class="text-label-sm text-outline">v2.4.0</p>
+</div>
+</aside>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="px-margin-mobile pt-8 pb-12 flex flex-col gap-8">
+<div class="w-full rounded-3xl overflow-hidden aspect-[4/3] bg-surface-container shadow-sm">
+<img alt="Tain Ka Hero Illustration" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvtORDZ1Iv-HxCkNj_kUXj8rOXCU86xRPegQBSaXTiib2tpT7TNNL4hTTV5ZfAl1B2BZ3HEGekkF_jJqzhTe1SKVsIkJOJJI1Z_HUsw6cwDxfvvb7Ea7abigIuClnrQN7wHPoHcZEzwQBsm_7EEvFqtoiDPHDJA1EcHndliP4WUAy59jiy51uOi4ij3MU2n4l9B7KxM87x8eF4ha248ElTQCw0HGioAFP10-H5kGm3uEqwEzW0bFlSoCnjE"/>
+</div>
+<div class="flex flex-col gap-4">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface leading-tight">
+                    Tain Ka — Đồng hành cùng sự phát triển bền vững của bạn
+                </h1>
+<p class="text-body-md text-on-surface-variant leading-relaxed">
+                    Cung cấp giải pháp vận hành, marketing, truyền thông và tư vấn doanh nghiệp chuyên nghiệp, giúp tối ưu chi phí, tăng hiệu quả kinh doanh và xây dựng thương hiệu bền vững.
+                </p>
+<div class="flex flex-col gap-3 mt-4">
+<button class="bg-primary text-on-primary py-4 px-8 rounded-xl font-bold shadow-lg active:scale-95 transition-all text-center">
+                        Đặt lịch tư vấn ngay
+                    </button>
+<button class="bg-surface-container-highest text-on-surface py-4 px-8 rounded-xl font-bold active:scale-95 transition-all text-center">
+                        Xem menu chi tiết
+                    </button>
+</div>
+</div>
+</section>
+<!-- Value Propositions -->
+<section class="bg-surface-container-low px-margin-mobile py-12 flex flex-col gap-6">
+<h2 class="font-headline-md text-headline-md text-center mb-2">Giá trị cốt lõi</h2>
+<div class="grid grid-cols-1 gap-4">
+<!-- High Quality -->
+<div class="bg-white p-6 rounded-2xl card-shadow flex items-start gap-4">
+<div class="bg-primary-fixed text-on-primary-fixed-variant p-3 rounded-xl">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Chất lượng cao</h4>
+<p class="text-label-md text-on-surface-variant">Cam kết mang lại kết quả vượt mong đợi với tiêu chuẩn QA/QC nghiêm ngặt.</p>
+</div>
+</div>
+<!-- Dedicated -->
+<div class="bg-white p-6 rounded-2xl card-shadow flex items-start gap-4">
+<div class="bg-primary-fixed text-on-primary-fixed-variant p-3 rounded-xl">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Tận tâm</h4>
+<p class="text-label-md text-on-surface-variant">Luôn lắng nghe và thấu hiểu để đưa ra giải pháp cá nhân hóa cho từng đối tác.</p>
+</div>
+</div>
+<!-- Flexible -->
+<div class="bg-white p-6 rounded-2xl card-shadow flex items-start gap-4">
+<div class="bg-primary-fixed text-on-primary-fixed-variant p-3 rounded-xl">
+<span class="material-symbols-outlined">rule</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Linh hoạt</h4>
+<p class="text-label-md text-on-surface-variant">Thích ứng nhanh chóng với sự thay đổi của thị trường và nhu cầu kinh doanh.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Categories -->
+<section class="px-margin-mobile py-12">
+<div class="flex justify-between items-end mb-8">
+<h2 class="font-headline-md text-headline-md">Dịch vụ chính</h2>
+<a class="text-primary font-bold text-sm" href="#">Tất cả</a>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Nội dung -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">edit_note</span>
+</div>
+<span class="font-bold text-on-surface">Nội dung</span>
+</div>
+<!-- Thiết kế -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">palette</span>
+</div>
+<span class="font-bold text-on-surface">Thiết kế</span>
+</div>
+<!-- Video -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">movie</span>
+</div>
+<span class="font-bold text-on-surface">Video</span>
+</div>
+<!-- E-commerce -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">shopping_cart</span>
+</div>
+<span class="font-bold text-on-surface">E-commerce</span>
+</div>
+<!-- Fanpage -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">group</span>
+</div>
+<span class="font-bold text-on-surface">Fanpage</span>
+</div>
+<!-- Ads -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">ads_click</span>
+</div>
+<span class="font-bold text-on-surface">Ads</span>
+</div>
+<!-- Pháp lý -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">gavel</span>
+</div>
+<span class="font-bold text-on-surface">Pháp lý</span>
+</div>
+<!-- QA/QC -->
+<div class="bg-white p-5 rounded-3xl card-shadow flex flex-col gap-4 active:scale-95 transition-transform">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">checklist_rtl</span>
+</div>
+<span class="font-bold text-on-surface">QA/QC</span>
+</div>
+</div>
+</section>
+<!-- Testimonials Mobile Slider -->
+<section class="py-12 bg-primary-container/10 overflow-hidden">
+<h2 class="font-headline-md text-headline-md px-margin-mobile mb-8">Đối tác nói gì</h2>
+<div class="flex overflow-x-auto no-scrollbar gap-4 px-margin-mobile snap-x">
+<!-- Card 1 -->
+<div class="min-w-[85vw] bg-white p-8 rounded-3xl card-shadow snap-center flex flex-col gap-6">
+<div class="flex gap-1 text-[#FFB800]">
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md italic text-on-surface-variant">"Dịch vụ của Tain Ka rất chuyên nghiệp. Họ giúp chúng tôi tối ưu hóa quy trình vận hành và tiết kiệm được hơn 30% chi phí marketing hàng tháng."</p>
+<div class="flex items-center gap-3">
+<img alt="Client 1" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3W0PRZ4-ZAvME7jw6nB8IJGzXianvxr71-5Tv7VhcSKy44htLe8A0dWPIyhxpnKAQ8KF7gx3rQZfiemi5bfovlHir0TzAcgZ0lDjc2hsxXqgLwxtvqPG45phXW-3FRVuSylvDMCZJqhRVJ-aL8ILKjI-PYJpQ38VfZ_O9SMGp-HKCNM0jjzPlooem0bnm-8Et6zfNBB4sRyD3kBNtu8aFoIfdJm9fJipjGg-lHMtgsvCn_24mtU8e9E7L2i_SOvDh2TCIZ3UrQNWL"/>
+<div>
+<p class="font-bold text-on-surface">Anh Khoa</p>
+<p class="text-label-sm text-outline">CEO, TechStart VN</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[85vw] bg-white p-8 rounded-3xl card-shadow snap-center flex flex-col gap-6">
+<div class="flex gap-1 text-[#FFB800]">
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md italic text-on-surface-variant">"Đội ngũ thiết kế và nội dung thực sự sáng tạo. Thương hiệu của chúng tôi đã thay đổi hoàn toàn diện mạo sau 3 tháng đồng hành cùng Tain Ka."</p>
+<div class="flex items-center gap-3">
+<img alt="Client 2" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAauh862GTntHv7xc3aZRgP8yte_fG74ypN39l-gkAiZPUCkNFll6ETFx2qf_bXKxmfo1NSkHinjDwYqL6wnc5F8jIPW4n17DwfWko9cP6MchiCyNIK742xuYig7pmNHLvzg0dauJwoZwuC72q-B08Ne2iqGjZvoiA_2WjsH2D6aTcNhTKgoaYac8X-4B_sAJW98UebzQ-QUZVnhf_w7LIPSseKVYcYDVbJ7CWtuXxhAAQ8SYeVICq10v_rCebqAFHas2Ty_P1whIE"/>
+<div>
+<p class="font-bold text-on-surface">Chị Lan Phương</p>
+<p class="text-label-sm text-outline">Marketing Manager, Bloom Spa</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile py-16 text-center flex flex-col gap-6">
+<div class="bg-primary p-8 rounded-[40px] text-on-primary flex flex-col gap-6 relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile leading-tight">Bắt đầu hành trình phát triển cùng chúng tôi</h2>
+<p class="text-body-md opacity-90">Chúng tôi luôn sẵn sàng lắng nghe bài toán của bạn.</p>
+<div class="flex flex-col gap-3">
+<button class="bg-white text-primary py-4 rounded-2xl font-bold active:scale-95 transition-transform">
+                        Đặt lịch tư vấn ngay
+                    </button>
+<button class="bg-primary-container/20 text-on-primary border border-white/30 py-4 rounded-2xl font-bold active:scale-95 transition-transform">
+                        Tìm hiểu thêm
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 glass-nav flex justify-around items-center px-4 pb-safe z-50 rounded-t-xl shadow-[0_-4px_20px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-primary font-bold active-dot active:scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-[10px] mt-1">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 active:scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-[10px] mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 active:scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">category</span>
+<span class="font-label-sm text-[10px] mt-1">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 active:scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">video_call</span>
+<span class="font-label-sm text-[10px] mt-1">Consult</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 active:scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-[10px] mt-1">Account</span>
+</a>
+</nav>
+<!-- FAB (Suppressed based on logic but added as per prompt potential) -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform z-40">
+<span class="material-symbols-outlined text-[28px]">chat_bubble</span>
+</button>
+<script>
+        const menuBtn = document.getElementById('menuButton');
+        const drawer = document.getElementById('navDrawer');
+        const overlay = document.getElementById('drawerOverlay');
+
+        function toggleDrawer() {
+            drawer.classList.toggle('-translate-x-full');
+            overlay.classList.toggle('hidden');
+            setTimeout(() => overlay.classList.toggle('opacity-0'), 10);
+            
+            if (drawer.classList.contains('-translate-x-full')) {
+                document.body.style.overflow = 'auto';
+            } else {
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleDrawer);
+        overlay.addEventListener('click', toggleDrawer);
+
+        // Smooth reveal on scroll logic (optional micro-interaction)
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

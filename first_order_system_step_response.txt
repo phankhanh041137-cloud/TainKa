@@ -1,0 +1,20 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+def f(t):
+    return 1 - np.exp(-0.2 * t)
+
+t = np.linspace(0, 50, 400)
+y = f(t)
+
+plt.figure(figsize=(10, 6))
+plt.plot(t, y, label=r'$y(t) = 1 - e^{-0.2t}$')
+plt.axhline(0.63, color='r', linestyle='--', label='63.2% Response Time ($t=\tau$)')
+plt.axvline(5, color='r', linestyle='--')
+plt.title('Time Response of a First-Order System ($k=1, \tau=5$)')
+plt.xlabel('Time (t)')
+plt.ylabel('Amplitude (y(t))')
+plt.legend()
+plt.grid(True)
+plt.savefig('first_order_step_response.png')
+plt.show()

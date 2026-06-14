@@ -1,0 +1,428 @@
+<!DOCTYPE html><html class="light" lang="vi" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Menu Dịch Vụ &amp; Sản Phẩm | Tain Ka</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2f3131",
+                        "on-surface-variant": "#554240",
+                        "surface-container-low": "#f3f3f3",
+                        "surface": "#f9f9f9",
+                        "tertiary-fixed": "#e4e2e2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary": "#5d5f5f",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "secondary-fixed": "#e2e2e2",
+                        "tertiary-container": "#a8a7a7",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-background": "#1a1c1c",
+                        "surface-tint": "#98443e",
+                        "on-surface": "#1a1c1c",
+                        "primary-container": "#f28b82",
+                        "primary": "#98443e",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary-container": "#616363",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e2e2e2",
+                        "outline": "#887270",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "surface-container": "#eeeeee",
+                        "surface-dim": "#dadada",
+                        "on-primary-fixed": "#3f0204",
+                        "primary-fixed": "#ffdad6",
+                        "outline-variant": "#dbc1be",
+                        "on-tertiary-container": "#3d3d3d",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#7a2e29",
+                        "on-secondary-fixed-variant": "#454747",
+                        "inverse-primary": "#ffb3ac",
+                        "surface-bright": "#f9f9f9",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "tertiary": "#5e5e5e",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#dfe0e0",
+                        "on-primary-container": "#6d2420"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "12px",
+                        "2xl": "16px",
+                        "3xl": "24px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "margin-tablet": "32px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .card-elevation {
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.04);
+        }
+        .card-hover:hover {
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.06);
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 z-50 w-full bg-surface/80 glass-nav shadow-sm">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="h-10 flex items-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFX9efWsoRDb2Kxwg5YsjbuX8FkVnII_YS_rO4_8RkjGb9JfcDgFcCeFhvplAYniPmS5tXNMQbJeNJa4D29Fp8zl4eoa09F9QbvP5faI8J2h608NWE5Jtk1EESnfY5bybFb9hEXJBJd9KV2C-ZcjrSY7kzCyEUUoe0x3I7clQgCDM2YIc_eftF6bOzlBqLf392c6wrgQ5Y71AivdHv73rlSUBOPOAZIznWwaj0PQ6mXOPNMcEUb08kOfTLCUqvToMlOGBYh9-3yw7p" alt="Tain Ka Logo" class="h-8 md:h-10 w-auto object-contain"></div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center gap-8"><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="{{DATA:SCREEN:SCREEN_44}}">TRANG CHỦ</a><a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md" href="{{DATA:SCREEN:SCREEN_22}}">MENU</a><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="{{DATA:SCREEN:SCREEN_10}}">CONTENT</a><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="{{DATA:SCREEN:SCREEN_18}}">OPERATIONS</a><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="{{DATA:SCREEN:SCREEN_20}}">SETUP</a><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="{{DATA:SCREEN:SCREEN_13}}">QUALITY MANAGEMENT</a><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="{{DATA:SCREEN:SCREEN_15}}">LIÊN HỆ</a></div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:scale-105 transition-transform" data-icon="search">search</button>
+<a class="bg-primary text-on-primary px-8 py-3 rounded-xl font-label-md hover:scale-105 active:scale-95 transition-all card-elevation inline-block" href="{{DATA:SCREEN:SCREEN_15}}">Contact</a>
+</div>
+</div>
+</nav>
+<!-- Hero / Breadcrumb Section -->
+<header class="pt-32 pb-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0">
+<nav class="flex items-center gap-2 mb-6 text-on-surface-variant font-label-sm">
+<span class="">Trang chủ</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary font-bold">Menu Dịch Vụ &amp; Sản Phẩm</span>
+</nav>
+<h1 class="font-display text-headline-lg-mobile md:text-display text-on-surface mb-4">Giải Pháp Quản Trị &amp; <br class="hidden md:block">Sáng Tạo Toàn Diện</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl">Chúng tôi đồng hành cùng sự phát triển bền vững của doanh nghiệp thông qua các dịch vụ chuyên nghiệp, từ vận hành thương mại điện tử đến sáng tạo nội dung đa nền tảng.</p>
+</header>
+<!-- Section 1: Detailed Service Packages -->
+<section class="py-20 bg-surface px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0">
+<div class="flex flex-col gap-12">
+<div class="flex items-end justify-between border-b border-outline-variant pb-8">
+<h2 class="font-display text-headline-lg text-on-surface">Gói Dịch Vụ Chi Tiết</h2>
+<span class="text-on-surface-variant font-label-md hidden md:block">Báo giá cập nhật 2026</span>
+</div>
+<!-- Bento Grid of Services -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter"><!-- Content Creation -->
+<div class="bg-surface-container-lowest p-unit*4 md:p-10 rounded-3xl card-elevation card-hover transition-all border border-transparent hover:border-primary-container flex flex-col h-full">
+<div class="bg-primary-container/20 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[32px]">edit_note</span>
+</div>
+<h3 class="font-display text-headline-md text-on-surface mb-4">Content Creation</h3>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Viết bài SEO &amp; kịch bản nội dung</span>
+</li>
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Thiết kế hình ảnh quảng cáo</span>
+</li>
+</ul>
+<div class="pt-6 border-t border-surface-variant">
+<p class="text-primary font-bold text-headline-md">300.000đ - 500.000đ</p>
+</div>
+</div>
+<!-- Branding & Design -->
+<div class="bg-surface-container-lowest p-unit*4 md:p-10 rounded-3xl card-elevation card-hover transition-all border border-transparent hover:border-primary-container flex flex-col h-full">
+<div class="bg-primary-container/20 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[32px]">palette</span>
+</div>
+<h3 class="font-display text-headline-md text-on-surface mb-4">Branding &amp; Design</h3>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Thiết kế Logo &amp; Visual ID</span>
+</li>
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Brand Guidelines chuyên nghiệp</span>
+</li>
+</ul>
+<div class="pt-6 border-t border-surface-variant">
+<p class="text-primary font-bold text-headline-md">500.000đ - 800.000đ</p>
+</div>
+</div>
+<!-- E-commerce & Operations -->
+<div class="bg-surface-container-lowest p-unit*4 md:p-10 rounded-3xl card-elevation card-hover transition-all border border-transparent hover:border-primary-container flex flex-col h-full">
+<div class="bg-primary-container/20 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[32px]">shopping_cart</span>
+</div>
+<h3 class="font-display text-headline-md text-on-surface mb-4">E-commerce &amp; Ops</h3>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Setup &amp; Vận hành gian hàng</span>
+</li>
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Tối ưu hóa tỷ lệ chuyển đổi</span>
+</li>
+</ul>
+<div class="pt-6 border-t border-surface-variant">
+<p class="text-primary font-bold text-headline-md">800.000đ - 1.500.000đ</p>
+</div>
+</div>
+<!-- Legal & Strategy -->
+<div class="bg-surface-container-lowest p-unit*4 md:p-10 rounded-3xl card-elevation card-hover transition-all border border-transparent hover:border-primary-container flex flex-col h-full">
+<div class="bg-primary-container/20 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[32px]">balance</span>
+</div>
+<h3 class="font-display text-headline-md text-on-surface mb-4">Legal &amp; Strategy</h3>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Đăng ký kinh doanh &amp; Thuế</span>
+</li>
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]" data-weight="fill">check_circle</span>
+<span class="">Tư vấn quy trình tự động hóa</span>
+</li>
+</ul>
+<div class="pt-6 border-t border-surface-variant">
+<p class="text-primary font-bold text-headline-md">Trên 2.000.000đ</p>
+</div>
+</div></div>
+</div>
+</section>
+<!-- Section 2: Portfolio/Real Works -->
+<section class="py-24 bg-surface-container-lowest overflow-hidden transition-all duration-1000 ease-out opacity-100 translate-y-0">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-16">
+<h2 class="font-display text-headline-lg text-on-surface mb-4">Sản Phẩm Thực Tế</h2>
+<p class="text-body-md text-on-surface-variant">Những dự án tiêu biểu chúng tôi đã thực hiện cho đối tác.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<!-- Brand Design -->
+<div class="group cursor-pointer">
+<div class="rounded-3xl overflow-hidden mb-6 aspect-[1.37]">
+<img alt="Brand Design Portfolio" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A collection of minimalist logo designs and high-end brand identity mockups showcased on premium paper and digital screens. The color scheme is dominated by soft pastel red, crisp white, and deep charcoal. The lighting is soft and studio-quality, emphasizing the clean lines and professional aesthetic of a modern 2026 design agency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuIG-oDzYncYARvZt3HmTvaCM1zqgQMbQIbPwx1s0RN_zXakmJcKOi6Yqn5Nymh1MJfVATuGp6UG9IEVQBaDfUeo8829U95hfyODIlJuoXzYioL6y9Qhxco1sUSQwjIUtA1yEunpqULBUjg_sb-zdMh7pJxs1mrJHE35bgXK9p_FISlDW4jZfTI24hICgz6jo8f02_EVjo6hqgEAU2bOz5sfzj5zKG3HpGw46_HU-ruSuEiPlOgAEUmyEkcpHODHQ2dGRAQ8U5CTtk">
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-label-sm uppercase tracking-wider">01. Branding</span>
+<h3 class="font-display text-headline-md text-on-surface mt-1">Hệ Thống Nhận Diện Thương Hiệu</h3>
+</div>
+<span class="material-symbols-outlined text-primary transition-transform group-hover:translate-x-2">arrow_forward</span>
+</div>
+</div>
+<!-- Social Media -->
+<div class="group cursor-pointer">
+<div class="rounded-3xl overflow-hidden mb-6 aspect-[1.37]">
+<img alt="Social Media Content" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A vibrant social media content grid presented on a mobile UI interface. The layout features an aesthetic Instagram-style grid with professional graphics, high-quality lifestyle photography, and consistent pastel red accents. The overall vibe is fresh, trendy, and highly engaging, reflecting top-tier digital content strategy in 2026." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjGl9LK3ZPti6DMoJT5veAm7wYiLn4-Rb-b_-__Vm9dLpX2XD4MpjCYfvExDUmUPSQUyQR1hfyDtiuuxCyZA3YSIeDUpL6mz1WNItpedYUwIt6wQwfDK6PCF4CDRcLjBKSMBtMwPy8aDzuTP2CYjn5_enC7FGZYrB2sPiksONXpgLzsCMoozK2Af9IYwiFcYYAenEzLwZIf-3q0H9G0CPINaLN1447cW-ccTdKH_NSSPwpAR6l_d2sf50Fd2aZ35g-1huOA3WlYdKR">
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-label-sm uppercase tracking-wider">02. Creative Content</span>
+<h3 class="font-display text-headline-md text-on-surface mt-1">Quản Trị Nội Dung Đa Nền Tảng</h3>
+</div>
+<span class="material-symbols-outlined text-primary transition-transform group-hover:translate-x-2">arrow_forward</span>
+</div>
+</div>
+<!-- E-commerce Stores -->
+<div class="group cursor-pointer">
+<div class="rounded-3xl overflow-hidden mb-6 aspect-[1.37]">
+<img alt="E-commerce Portfolio" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional e-commerce shop setup display showing optimized product listings on Shopee and Lazada. The user interface is clean and organized, with clear category layouts and high-converting product imagery. The scene is bright and professional, highlighting a seamless shopping experience and expert store management services." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgrPkxOOcOLSEfqjWHDJaJZVaGX6C9ZSj28RZa8ODR2_340nMv6-vLpRGp7vFFs6QM2Lzpm-1XUoGwwvzV_zYnIpL2BkTpFaqJAUj2qqGr9EzahSRjb7sJ43HBKABfx0J8sk7p0NUSDo0EFYArrSrRx45rWY5zy3Pg4kx9OdRpS3gG1Xu1qu2odbHhOAJoy2hIzf2vjSkqxpa6v62TM-AUpY8dmMowEmrEur8PvRY8tdjz4dL2yFMseffr7hMZ9ubGktOxbk_PcoSB">
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-label-sm uppercase tracking-wider">03. Operations</span>
+<h3 class="font-display text-headline-md text-on-surface mt-1">Vận Hành Sàn TMĐT Chuyên Nghiệp</h3>
+</div>
+<span class="material-symbols-outlined text-primary transition-transform group-hover:translate-x-2">arrow_forward</span>
+</div>
+</div>
+<!-- Video Production -->
+<div class="group cursor-pointer">
+<div class="rounded-3xl overflow-hidden mb-6 aspect-[1.37]">
+<img alt="Video Production Portfolio" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dynamic creative video production scene featuring a modern short-form video editing interface. The visuals are sleek and energetic, with motion graphics and transitions visible on-screen. The workspace is illuminated with soft ambient lighting and pastel red tones, capturing the fast-paced and high-quality nature of professional video storytelling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwJ7xnWkC9-Upba4YjWZCCEhPjFdY1VCg6PMsua_9gTUeF_Uhmv_R9auH_MdgWcUyjqVxJxTMl_8YBvmJ6MJM2_ZXGVsXHbXxfGMYWJgPk9J_9wLX3KDBp5ZBFmMa1n2J2A6Q3jJf_zopJfpx_tutVytCWC0lO4_iupr70OJHMd-EWa86BgbxKie7yLb0vWDUF46kWCTVAwNsxVFMI3phGMYn47ZxTLfeqaVXGOAUVu_7SwWxkOjbl9VRLU7jMWZAbfsp213bzN-0u">
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-label-sm uppercase tracking-wider">04. Video Production</span>
+<h3 class="font-display text-headline-md text-on-surface mt-1">Sản Xuất Video Quảng Cáo &amp; Reels</h3>
+</div>
+<span class="material-symbols-outlined text-primary transition-transform group-hover:translate-x-2">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Additional Fees -->
+<section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0">
+<div class="bg-surface-container-high/30 rounded-[40px] p-8 md:p-16 border border-white/50 card-elevation">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-display text-headline-lg text-on-surface mb-4">Dịch Vụ Bổ Sung</h2>
+<p class="text-on-surface-variant">Chi tiết các khoản phí phát sinh theo yêu cầu đặc biệt của quý khách.</p>
+</div>
+<div class="space-y-4">
+<!-- Row 1 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest rounded-2xl hover:bg-primary-container/5 transition-colors group">
+<div class="flex items-center gap-4 mb-2 md:mb-0">
+<span class="material-symbols-outlined text-primary">bolt</span>
+<span class="font-bold text-on-surface">Phí bàn giao siêu tốc</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-on-surface-variant text-sm italic">Trong vòng 24-48 giờ</span>
+<span class="text-primary font-bold">+20% Giá trị gói</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest rounded-2xl hover:bg-primary-container/5 transition-colors group">
+<div class="flex items-center gap-4 mb-2 md:mb-0">
+<span class="material-symbols-outlined text-primary">edit_square</span>
+<span class="font-bold text-on-surface">Phí chỉnh sửa bổ sung</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-on-surface-variant text-sm italic">Sau khi đã chốt phương án</span>
+<span class="text-primary font-bold">Từ 200.000đ/lần</span>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest rounded-2xl hover:bg-primary-container/5 transition-colors group">
+<div class="flex items-center gap-4 mb-2 md:mb-0">
+<span class="material-symbols-outlined text-primary">description</span>
+<span class="font-bold text-on-surface">Soạn thảo hợp đồng</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-on-surface-variant text-sm italic">Dịch vụ pháp lý đi kèm</span>
+<span class="text-primary font-bold">Miễn phí cho gói &gt;10tr</span>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest rounded-2xl hover:bg-primary-container/5 transition-colors group"><div class="flex items-center gap-4 mb-2 md:mb-0">
+<span class="material-symbols-outlined text-primary">copyright</span>
+<span class="font-bold text-on-surface">Phí mua đứt bản quyền</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-on-surface-variant text-sm italic">Chuyển nhượng toàn bộ quyền sở hữu</span>
+<span class="text-primary font-bold">2.000.000đ</span>
+</div></div>
+</div>
+<div class="mt-16 p-8 bg-primary rounded-3xl text-on-primary text-center card-elevation">
+<h4 class="font-display text-headline-md mb-2">Bạn cần một gói dịch vụ riêng?</h4>
+<p class="mb-8 opacity-90">Chúng tôi luôn sẵn sàng tùy chỉnh quy trình để phù hợp nhất với mô hình kinh doanh của bạn.</p>
+<button class="bg-surface-container-lowest text-primary px-10 py-4 rounded-xl font-bold hover:scale-105 active:scale-95 transition-all">Nhận Tư Vấn Miễn Phí</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full rounded-t-[32px] mt-gutter">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto border-t border-surface-variant">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<div class="h-10 flex items-center mb-2"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFX9efWsoRDb2Kxwg5YsjbuX8FkVnII_YS_rO4_8RkjGb9JfcDgFcCeFhvplAYniPmS5tXNMQbJeNJa4D29Fp8zl4eoa09F9QbvP5faI8J2h608NWE5Jtk1EESnfY5bybFb9hEXJBJd9KV2C-ZcjrSY7kzCyEUUoe0x3I7clQgCDM2YIc_eftF6bOzlBqLf392c6wrgQ5Y71AivdHv73rlSUBOPOAZIznWwaj0PQ6mXOPNMcEUb08kOfTLCUqvToMlOGBYh9-3yw7p" alt="Tain Ka Logo" class="h-8 w-auto object-contain"></div>
+<p class="text-label-sm text-on-surface-variant">© 2026 Tain Ka. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0"><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_44}}">TRANG CHỦ</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_22}}">MENU</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_10}}">CONTENT</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_18}}">OPERATIONS</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_20}}">SETUP</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_13}}">QUALITY MANAGEMENT</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm" href="{{DATA:SCREEN:SCREEN_15}}">LIÊN HỆ</a></div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">language</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation Shell (BottomNavBar) -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-surface/90 glass-nav z-50 px-6 py-4 flex justify-between items-center shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px]">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">widgets</span>
+<span class="text-[10px] font-bold">Menu</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">star</span>
+<span class="text-[10px]">Works</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px]">Account</span>
+</button>
+</div>
+<script>
+        // Soft entrance animation logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section, header').forEach(el => {
+                el.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+</body></html>

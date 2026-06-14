@@ -1,0 +1,386 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Tain Ka | Giải Pháp Setup Toàn Diện 2026</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#a8a7a7",
+                        "error": "#ba1a1a",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-tertiary-container": "#3d3d3d",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-primary-container": "#6d2420",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#dbc1be",
+                        "on-background": "#1a1c1c",
+                        "secondary-container": "#dfe0e0",
+                        "on-surface-variant": "#554240",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "primary": "#98443e",
+                        "background": "#f9f9f9",
+                        "surface-container-high": "#e8e8e8",
+                        "outline": "#887270",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5e5e5e",
+                        "surface-container-low": "#f3f3f3",
+                        "tertiary-fixed": "#e4e2e2",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "surface-bright": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#f28b82",
+                        "surface-variant": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#616363",
+                        "on-primary-fixed": "#3f0204",
+                        "surface-tint": "#98443e",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "on-secondary-fixed-variant": "#454747",
+                        "primary-fixed": "#ffdad6",
+                        "on-surface": "#1a1c1c",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-dim": "#dadada",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-primary-fixed-variant": "#7a2e29",
+                        "secondary": "#5d5f5f",
+                        "inverse-primary": "#ffb3ac"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "32px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(242, 139, 130, 0.05) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl dark:bg-surface-container-lowest/80 shadow-[0px_4px_20px_rgba(0,0,0,0.04)] h-20">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-margin-desktop h-full">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-container cursor-pointer active:scale-95 transition-transform"><img alt="Tain Ka Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDcX4lzhwKdqz1D6cQSpM54rS0f7TyjBnUjZLoJq3KfbWN14YC6qpSTqsiZy_v0cVLE6J0bUvroWyt4I-Vm4Q-PXGh0kjuJy89jy9OZYT1TWnkAbaN8DYcF9m2sW71edflRrmxQCtOoBFTUmVPvyyjNwRldgVf8Ttl87gcyMN4nHRRPU2eo983sjgunNXun4TOhaXFuoewvRm87hin2lBL4gIhJtC6UFGpzimsu7CQEiR_UVO9xk2i15nhXnEFt7V83RJaxdAJJJYF"></div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="#">Home</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="#">Menu</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="#">Content</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="#">Operations</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Setup</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="#">Quality Management</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="{{DATA:SCREEN:SCREEN_18}}">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-3 rounded-xl font-label-md text-label-md font-bold hover:scale-102 transition-transform duration-200 cursor-pointer active:scale-95">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center overflow-hidden hero-gradient">
+<div class="max-w-[1280px] mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-20">
+<div class="z-10">
+<span class="inline-block px-4 py-1 rounded-full bg-primary-container/20 text-primary font-label-sm text-label-sm mb-6">SERVICES 2026</span>
+<h1 class="font-display text-display text-on-surface mb-6 leading-tight">
+                        Giải Pháp <span class="text-primary-container">Setup Toàn Diện</span> 2026
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-10 max-w-xl">
+                        Từ không gian vật lý đến nền tảng số, Tain Ka kiến tạo nền móng vững chắc cho sự phát triển của bạn. Chúng tôi đồng hành cùng bạn từ ý tưởng đến thực thi.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a href="{{DATA:SCREEN:SCREEN_18}}" class="bg-primary text-white px-10 py-4 rounded-xl font-label-md text-label-md font-bold hover:scale-105 transition-all shadow-[0px_10px_30px_rgba(152,68,62,0.2)] inline-block text-center">Tư vấn ngay</a>
+<button class="bg-surface-container-low text-on-surface px-10 py-4 rounded-xl font-label-md text-label-md font-bold hover:bg-surface-container transition-all">
+                            Xem quy trình
+                        </button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-container/10 blur-3xl rounded-full"></div>
+<img alt="Setup Services Concept" class="relative z-10 w-full rounded-2xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] transform group-hover:scale-[1.01] transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzEGHN_fhxKiwFxKeyEq3RJNvnteVJTNqmxUC9-4FAiTLhCfhuJkleAKJuWPHVnI8AOCwKOYNYJi8oBRzxJKzW1jSE4Xub6L9JRqqOfGqfHsRuZyeSIu0OlUn0i6fo2_glUMj27wPzVj88WcpuE40xvEAnGCciE9_R6SwSUHsx7WVQZtNbYqdrhErCY9VK8W8SeQpMX-mcA_ODjsVSYkICDdLWXXug2PsaZu1z2fiu2dGPvDzUz6RAvp4MCAeXJ47qLkeAaFS9WazU">
+</div>
+</div>
+</section>
+<!-- Core Values -->
+<section class="py-32 bg-white">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="text-center mb-20">
+<h2 class="font-headline-lg text-headline-lg mb-4 text-on-surface">Tiêu chuẩn thực thi chuyên nghiệp</h2>
+<p class="font-body-md text-body-md text-secondary max-w-2xl mx-auto">Cam kết mang lại giá trị thực tế thông qua các tiêu chí khắt khe nhất trong ngành dịch vụ setup.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="p-8 rounded-xl bg-surface-container-low transition-all hover:bg-white hover:shadow-[0px_10px_30px_rgba(0,0,0,0.04)]">
+<div class="w-14 h-14 bg-primary-container/20 rounded-xl flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Chất lượng 2026</h3>
+<p class="font-body-md text-body-md text-secondary">Ứng dụng công nghệ và xu hướng mới nhất vào mọi không gian trải nghiệm.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low transition-all hover:bg-white hover:shadow-[0px_10px_30px_rgba(0,0,0,0.04)]">
+<div class="w-14 h-14 bg-primary-container/20 rounded-xl flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Thực thi chuẩn mực</h3>
+<p class="font-body-md text-body-md text-secondary">Quy trình triển khai chi tiết, đảm bảo tiến độ và thẩm mỹ tối ưu.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low transition-all hover:bg-white hover:shadow-[0px_10px_30px_rgba(0,0,0,0.04)]">
+<div class="w-14 h-14 bg-primary-container/20 rounded-xl flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">group_work</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Đồng hành bền vững</h3>
+<p class="font-body-md text-body-md text-secondary">Hỗ trợ vận hành và tối ưu hóa ngay cả sau khi bàn giao dự án.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Setup Services Grid -->
+<section class="py-32 bg-surface">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Danh mục dịch vụ Setup</h2>
+<p class="font-body-md text-body-md text-secondary max-w-xl">Hệ sinh thái dịch vụ đa dạng, đáp ứng mọi nhu cầu từ kinh doanh truyền thống đến thương mại số.</p>
+</div>
+<img alt="Icon Set Visualization" class="w-64 h-auto opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt2XfDrxGazGhuH7tEQBnSPhNtEt8WSm95lRemj4eQzqa0kSdUvvOpVsOfhJbs9vJoiR3reBUM-xnxuUYAET-meXflMQkOFeOU6X6JY6t_1Qu1xj3fcFi8lp9WHdFH04-o1wsglQ8uHtroTdkC48cZgeAdinmY7zVqNZ61td5Ut2Y9NFAoReXWx9PwN4OxhCiToOBTCoeIIP09Xr9Zirw2OxxjCZPMbUYlIGxZ3aiKtujWbSrXsb7IdoMWE6uJ2Fkc-XfyN7ikjc2O">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Setup Không gian -->
+<div class="glass-card p-10 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">storefront</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Setup Không gian</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Bếp chuyên dụng</span>
+</li>
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Quầy bar tối ưu</span>
+</li>
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Cửa hàng Retail</span>
+</li>
+</ul>
+<div class="mt-12 pt-6 border-t border-surface-variant">
+<a class="text-primary font-label-md text-label-md font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">Tìm hiểu thêm <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Setup Nền tảng số -->
+<div class="glass-card p-10 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">language</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Setup Nền tảng số</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Website E-commerce</span>
+</li>
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Fanpage Facebook</span>
+</li>
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup TikTok Marketing</span>
+</li>
+</ul>
+<div class="mt-12 pt-6 border-t border-surface-variant">
+<a class="text-primary font-label-md text-label-md font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">Tìm hiểu thêm <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Setup Nhận diện -->
+<div class="glass-card p-10 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">brush</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Setup Nhận diện</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Thương hiệu (Visual ID)</span>
+</li>
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Layout thiết kế</span>
+</li>
+<li class="flex items-center gap-3 text-secondary group-hover:text-on-surface transition-colors">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-md text-body-md">Setup Không gian trải nghiệm</span>
+</li>
+</ul>
+<div class="mt-12 pt-6 border-t border-surface-variant">
+<a class="text-primary font-label-md text-label-md font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">Tìm hiểu thêm <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Strategy Section -->
+<section class="py-32 bg-white relative overflow-hidden">
+<div class="absolute right-0 top-0 w-1/3 h-full bg-primary-container/5 rounded-l-full blur-3xl"></div>
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="text-center mb-24">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Quy trình Setup Chuẩn mực</h2>
+<p class="font-body-md text-body-md text-secondary">Phương pháp luận khoa học, kết quả hữu hình.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+<!-- Connector Line (Desktop Only) -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-[2px] bg-primary-container/20 -z-10"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full bg-white shadow-xl flex items-center justify-center mb-8 border-4 border-primary-container relative">
+<span class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</span>
+<span class="material-symbols-outlined text-4xl text-primary">location_on</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Site Survey</h4>
+<p class="font-body-md text-body-md text-secondary">Khảo sát hiện trạng, đánh giá tiềm năng không gian.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full bg-white shadow-xl flex items-center justify-center mb-8 border-4 border-primary-container relative">
+<span class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">2</span>
+<span class="material-symbols-outlined text-4xl text-primary">architecture</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Design &amp; Layout</h4>
+<p class="font-body-md text-body-md text-secondary">Thiết kế ý tưởng và phân bổ công năng chi tiết.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full bg-white shadow-xl flex items-center justify-center mb-8 border-4 border-primary-container relative">
+<span class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">3</span>
+<span class="material-symbols-outlined text-4xl text-primary">construction</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Implementation</h4>
+<p class="font-body-md text-body-md text-secondary">Triển khai thi công và lắp đặt thiết bị đồng bộ.</p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full bg-white shadow-xl flex items-center justify-center mb-8 border-4 border-primary-container relative">
+<span class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">4</span>
+<span class="material-symbols-outlined text-4xl text-primary">task_alt</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Handover</h4>
+<p class="font-body-md text-body-md text-secondary">Nghiệm thu, bàn giao và hướng dẫn vận hành.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-primary text-white">
+<div class="max-w-[1280px] mx-auto px-margin-desktop text-center">
+<h2 class="font-display text-headline-lg text-white mb-6">Sẵn sàng để kiến tạo nền móng vững chắc?</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed mb-12 max-w-2xl mx-auto">Hãy để Tain Ka giúp bạn biến ý tưởng thành hiện thực với giải pháp setup chuyên nghiệp nhất 2026.</p>
+<button class="bg-white text-primary px-12 py-5 rounded-xl font-headline-md text-headline-md font-bold hover:scale-105 transition-all shadow-2xl">
+                    Bắt đầu ngay hôm nay
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-high w-full pt-20 pb-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-[1280px] mx-auto px-margin-desktop">
+<div class="flex flex-col gap-6">
+<div class="font-headline-md text-headline-md text-primary font-bold"><img alt="Tain Ka Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDcX4lzhwKdqz1D6cQSpM54rS0f7TyjBnUjZLoJq3KfbWN14YC6qpSTqsiZy_v0cVLE6J0bUvroWyt4I-Vm4Q-PXGh0kjuJy89jy9OZYT1TWnkAbaN8DYcF9m2sW71edflRrmxQCtOoBFTUmVPvyyjNwRldgVf8Ttl87gcyMN4nHRRPU2eo983sjgunNXun4TOhaXFuoewvRm87hin2lBL4gIhJtC6UFGpzimsu7CQEiR_UVO9xk2i15nhXnEFt7V83RJaxdAJJJYF"></div>
+<p class="font-label-md text-label-md text-secondary">Đối tác setup chuyên nghiệp cho doanh nghiệp hiện đại.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-on-surface font-bold">Quick Links</h4>
+<div class="flex flex-col gap-2">
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Cookie Policy</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-on-surface font-bold">Support</h4>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_18}}">Contact Support</a>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-margin-desktop mt-16 pt-8 border-t border-surface-variant/30 text-center">
+<p class="font-label-md text-label-md text-secondary">© 2026 Tain Ka Setup Services. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation if needed
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+
+</body></html>

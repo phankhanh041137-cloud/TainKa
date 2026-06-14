@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tain Ka - Dự án Thi công &amp; Setup Tiêu biểu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f9f9f9;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-layer-1 {
+            background-color: #ffffff;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.04);
+        }
+        .tonal-layer-2 {
+            background-color: #ffffff;
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.06);
+        }
+        .glass-nav {
+            background-color: rgba(249, 249, 249, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+        /* Custom spacing as per brand anchors */
+        .section-padding {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+        @media (min-width: 1024px) {
+            .section-padding {
+                padding-top: 120px;
+                padding-bottom: 120px;
+            }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#5d5f5f",
+                        "primary-fixed": "#ffdad6",
+                        "surface-dim": "#dadada",
+                        "inverse-surface": "#2f3131",
+                        "secondary-container": "#dfe0e0",
+                        "surface-variant": "#e2e2e2",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "on-surface": "#1a1c1c",
+                        "on-secondary-container": "#616363",
+                        "primary": "#98443e",
+                        "outline": "#887270",
+                        "tertiary-fixed": "#e4e2e2",
+                        "tertiary-container": "#a8a7a7",
+                        "surface-container": "#eeeeee",
+                        "on-primary-container": "#6d2420",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "on-tertiary-container": "#3d3d3d",
+                        "on-surface-variant": "#554240",
+                        "outline-variant": "#dbc1be",
+                        "secondary-fixed": "#e2e2e2",
+                        "inverse-primary": "#ffb3ac",
+                        "on-background": "#1a1c1c",
+                        "on-secondary-fixed-variant": "#454747",
+                        "on-primary-fixed": "#3f0204",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary": "#5e5e5e",
+                        "surface-tint": "#98443e",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-primary-fixed-variant": "#7a2e29",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "primary-container": "#f28b82",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "margin-tablet": "32px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<a class="flex items-center transition-transform hover:scale-105 duration-200" href="#">
+<img alt="Tain Ka Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2PEqAMiwJsk2dZuwa0RNF4wzZ5kBn7VDv9tZo_cWY-PbHlKGqPNcrJivEmNmhgWdSIOYYlU4h2CSuTmZ4dVpVGwf2zxh2_8VfmbcePJRksuiFkJ8RA0VTj0nVw9tlVdAO-7V3WIWWhgcCzMr5MYLPSyoHsGb494JqE37i86tE1MDPvBoaUXfKZBMIGzvcn-MNJiP10SOL76UOryKAolq48PohthEQJK4Pim0SxxMdjpcLaHGwfArSt1avJJisCHqM0AYy0hzgwdIV"/>
+</a>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8"><a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Trang chủ</a><a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Dịch vụ</a><a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Nội dung</a><a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Vận hành</a><a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1" href="#">Setup</a><a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Chất lượng</a></div>
+<div class="flex items-center gap-4">
+<a class="bg-primary-container text-on-primary-container px-6 py-2 rounded-xl font-label-md text-label-md hover:scale-105 transition-transform active:scale-95 duration-200 inline-block" href="{{DATA:SCREEN:SCREEN_24}}">Liên hệ</a>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+<div class="absolute inset-0 -z-10">
+<img alt="Tain Ka Portfolio Construction Showcase" class="w-full h-full object-cover opacity-20" src="https://lh3.googleusercontent.com/aida/AP1WRLuuKN9vr9Yax1Nr8ONtgGXBi1C3FTmYUA-9_rcc09Cr6OWRTgw_ilFYOmkywXC9w6a_FGR9z1cfp6TaARIwrvcfm3BwyB60_aY1asDTvTXaT1Tq4txrpVOw9iZxWL8uFnTT52TZMKSD4ZK3YhZZec_iBDj_t45-sT-RvU9te9YFmq6IIo9aUdZFLrJEM3XCiMADoTBa0giHP2mV0Y8gh3D9M1THf8wajRhiooJfaYwWQrrDEMlWCLnZKwjE"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/50 to-surface"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h1 class="font-display text-display md:text-display mb-6 animate-fade-in-up">Năng Lực Thi Công &amp; Setup Chuyên Nghiệp</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto mb-10">
+            Hiện thực hóa những không gian ẩm thực đẳng cấp tại các trung tâm thương mại hàng đầu thông qua quy trình chuẩn xác và tinh tế.
+        </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center"><a class="bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md text-label-md shadow-lg hover:scale-105 transition-transform active:scale-95 inline-block" href="{{DATA:SCREEN:SCREEN_24}}">Xem dự án mới nhất</a><a class="bg-surface-container-low text-on-surface px-8 py-4 rounded-xl font-label-md text-label-md hover:bg-surface-container transition-colors inline-block" href="{{DATA:SCREEN:SCREEN_24}}">Quy trình kỹ thuật</a></div>
+</div>
+</header>
+<!-- Project Categories / Bento Grid -->
+<section class="section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-2">Danh Mục Dự Án</h2>
+<div class="h-1 w-20 bg-primary-container rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Category 1 -->
+<div class="md:col-span-7 tonal-layer-1 p-10 rounded-xl flex flex-col justify-between group hover:shadow-xl transition-all duration-300">
+<div>
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wider">Thi công &amp; Cải tạo Tổ hợp</span>
+<h3 class="font-headline-lg text-headline-lg mt-4 mb-4">OEDO Alley (Saigon Centre)</h3>
+<p class="font-body-md text-body-md text-secondary mb-8">Dự án cải tạo quy mô lớn tại trung tâm Quận 1, kết hợp nhiều phong cách ẩm thực Nhật Bản trong một không gian đồng nhất.</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">architecture</span>
+<span class="font-label-md text-label-md">Tổng thể cải tạo</span>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="md:col-span-5 bg-inverse-surface p-10 rounded-xl text-inverse-on-surface flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300">
+<div>
+<span class="text-primary-fixed-dim font-label-sm text-label-sm uppercase tracking-wider">Dự án Mall &amp; Plaza</span>
+<h3 class="font-headline-md text-headline-md mt-4 mb-4">Somtum Thai (Hùng Vương Plaza)</h3>
+<p class="font-body-md text-body-md opacity-80">Setup hoàn thiện cửa hàng mới với tiêu chuẩn thi công nhanh chóng và thẩm mỹ cao tại trung tâm thương mại Plaza.</p>
+</div>
+<button class="flex items-center gap-2 font-label-md text-label-md text-primary-fixed-dim hover:gap-4 transition-all">
+                    Xem chi tiết <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Category 3 -->
+<div class="md:col-span-12 tonal-layer-1 rounded-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+<div class="p-10 flex flex-col justify-center">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wider">Hệ thống Phức hợp SACHI GARDEN</span>
+<h3 class="font-headline-lg text-headline-lg mt-4 mb-6">Thảo Điền Complex</h3>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Sushi Hokkaido Sachi</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Gyu Shige - Ngưu Phồn</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Somtum Thai</span>
+</li>
+</ul>
+<div class="flex gap-4">
+<span class="bg-surface-container-high px-4 py-1 rounded-full text-label-sm font-label-sm">Premium Setup</span>
+<span class="bg-surface-container-high px-4 py-1 rounded-full text-label-sm font-label-sm">High-Tech Kitchen</span>
+</div>
+</div>
+<div class="relative min-h-[300px]">
+<img alt="Modern high-end restaurant interior project" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCUbMzcf5sOd9pZmnJfbSqjeyhcc9UIgIlPor4kJYTFRLd5YKb1TG36yWFd0ML6I6DCoyvCIaMVsNKzgSUv4GyYiuejFyTRGBtM-c29S3l6NZ4ufcwg1uZhv86-BsBnU0chSMAZjKcVGErr7I7mLyKZUPUo6oRZ7w7vxHxAkjSR1f2Aj4mVN7popMCNyWb1K3wVsOm-V321rtl0qW8O82HrIF2dltAQJlLCbedx4KWpMuZt-QWABzMZy7vs1jxkl8jaF_1Kr8vYEgr"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Project Grid Section -->
+<section class="section-padding bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-2">Chi Tiết Các Dự Án Tại Vincom Đồng Khởi</h2>
+<p class="font-body-md text-body-md text-secondary">Hợp tác chiến lược lâu dài tại các vị trí đắc địa nhất TP.HCM</p>
+</div>
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 group" href="{{DATA:SCREEN:SCREEN_24}}">Xem tất cả dự án <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">trending_flat</span></a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Project Card 1 -->
+<div class="tonal-layer-2 rounded-xl overflow-hidden group cursor-pointer">
+<div class="aspect-[4/3] relative overflow-hidden bg-surface-container">
+<img alt="Botejyu Vincom Dong Khoi project" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfCQrRRKiRcHXlYPZ2F_L-_pR8eeblLJj5HTgRXp__2dLxl-aBMOGMLOYsn3Y1ZffXhxMuowEqwiJvVYv_XxIRvCYeko8BHpNfnLT8Mo9-pwmsD1ZWkvgPY4ejEdqU-LmYgCLBdOmZ8EiEvBOKxcaSz57evM-nIk4OpRI1dqYPaHeUyuzLZjFOx2OCpdB70N3fqv3CGIhquXJabTfR05g6g0FNk_vQwNNtEiQuIQskZwl6Ahz6CLY9Xhs4-56G9iCoET8bxhepQnst"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 rounded-lg text-label-sm font-label-sm">Renovation</div>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md mb-2">Botejyu Vincom</h4>
+<p class="font-body-md text-body-md text-secondary mb-4">Cải tạo và xây dựng mới toàn bộ không gian nội thất, tối ưu hóa công năng phục vụ.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Hoàn thành 2024</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="tonal-layer-2 rounded-xl overflow-hidden group cursor-pointer">
+<div class="aspect-[4/3] relative overflow-hidden bg-surface-container">
+<img alt="Azanoha Vincom Dong Khoi project" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc-q-1uEYDDeFILPHs9aSafLWd7aMfWH_KitEJu23Gcb650N7e8biQ9K4USEDnUzR4w7kbpVE0jUs2OWtKsYEfEA0DT-gn_msHWGPf-xE8r-1x71thNXV8rZKw_Y35Vmr0MePW4o_aRbUJnG3mWUruwjeZy9QO4ynMPp4BQFbn7YUPtRH_asCUjLEFxTH_1l2RpniTkaeHOYzygdshwjpsAbiLePR2gTSc9yZuhxr7THtV-ihIrT2Nl4lSZ5kV1M58JPSyXfXIRWqg"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 rounded-lg text-label-sm font-label-sm">Total Setup</div>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md mb-2">Azanoha Vincom</h4>
+<p class="font-body-md text-body-md text-secondary mb-4">Setup trọn gói từ cơ sở hạ tầng đến hoàn thiện trang trí thẩm mỹ cao cấp.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Hoàn thành 2023</span>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="tonal-layer-2 rounded-xl overflow-hidden group cursor-pointer">
+<div class="aspect-[4/3] relative overflow-hidden bg-surface-container">
+<img alt="Jin Din Rou Vincom Dong Khoi project" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfV5j3swVqDQp5v9yjp2PilKw3B8ZLAAaMfddripDq5AIZJOI7ohAUr9u4EgGYDLFrVQ1gP1RKwdgNLw9bAHcysEUBk9oKOH1kHEzoyKSmLlRsghr88CfE0ZwiBr--a74k7ESQFwStrRlb1TtiSVc7OlOWjfEE28esuIM0baSv4TcnQMpyLWEm6jJVemr2RDaBdUzKHNJVReaK_SSCfIal6dO0HEqVUbNEUUprOxxanGp-SsALc3knxBu1N06-YGJs0OO4rBowwPwI"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 rounded-lg text-label-sm font-label-sm">Interior Refit</div>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md mb-2">Jin Din Rou Vincom</h4>
+<p class="font-body-md text-body-md text-secondary mb-4">Thi công cải tạo không gian, làm mới thương hiệu với ngân sách tối ưu.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Hoàn thành 2023</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quality Commitment Section -->
+<section class="section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-primary-fixed/20 rounded-3xl p-8 md:p-16 flex flex-col md:flex-row gap-12 items-center">
+<div class="flex-1">
+<h2 class="font-headline-lg text-headline-lg mb-6">Cam Kết Chất Lượng Tain Ka</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-10">
+                    Chúng tôi hiểu rằng một không gian dịch vụ hoàn hảo bắt đầu từ những chi tiết nhỏ nhất. Tain Ka đặt tiêu chuẩn khắt khe cho mọi công trình.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="flex gap-4">
+<div class="bg-primary-container p-3 rounded-xl h-fit">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<h5 class="font-label-md text-label-md mb-1">Kỹ thuật chuẩn xác</h5>
+<p class="font-body-md text-body-md text-secondary text-sm">Tuân thủ nghiêm ngặt các bản vẽ kỹ thuật và quy định TTTM.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-primary-container p-3 rounded-xl h-fit">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">timer</span>
+</div>
+<div>
+<h5 class="font-label-md text-label-md mb-1">Tiến độ vượt trội</h5>
+<p class="font-body-md text-body-md text-secondary text-sm">Quy trình tối ưu đảm bảo bàn giao đúng hoặc trước thời hạn.</p>
+</div>
+</div>
+</div>
+<div class="mt-12 rounded-2xl overflow-hidden shadow-lg">
+<img alt="Đội ngũ Tain Ka thi công nội thất chuyên nghiệp" class="w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtfjUzojlDJTsh8G7GRSJzt8LohpjQJ7Z00L9PK6AqcLvwS-kGXBWx3s7tgjEXhdGG68ROKNTyMutTFPjOE2h8dPgAbHoAGWDexu-sluOlBbhcBAV7sVNzgAHRmd4yA61LURMImEflKnF17Eb9wBfei66AOXX1yyLvHXOoLGHtFMcTEMUF5lXXcLk1A4vIkeEHYSt5xHMZPyALqUqjJ9VcJjqjMFR9e50iFYuH3zOzvM5kNSe8kU3t2e4od"/>
+</div>
+</div>
+<div class="flex-1 w-full grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<div class="aspect-square rounded-2xl bg-surface-container flex items-center justify-center p-6 text-center shadow-sm">
+<div class="space-y-2">
+<span class="font-display text-headline-lg text-primary">50+</span>
+<p class="text-label-sm font-label-sm text-secondary uppercase">Dự án Mall</p>
+</div>
+</div>
+<div class="aspect-square rounded-2xl bg-inverse-surface flex items-center justify-center p-6 text-center">
+<div class="space-y-2">
+<span class="font-display text-headline-lg text-primary-fixed">100%</span>
+<p class="text-label-sm font-label-sm text-primary-fixed-dim uppercase">Hài lòng</p>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-square rounded-2xl bg-primary-container flex items-center justify-center p-6 text-center">
+<div class="space-y-2">
+<span class="font-display text-headline-lg text-on-primary-container">10y</span>
+<p class="text-label-sm font-label-sm text-on-primary-container uppercase">Kinh nghiệm</p>
+</div>
+</div>
+<div class="aspect-square rounded-2xl bg-surface-container flex items-center justify-center p-6 text-center shadow-sm">
+<div class="space-y-2">
+<span class="font-display text-headline-lg text-primary">24/7</span>
+<p class="text-label-sm font-label-sm text-secondary uppercase">Hỗ trợ kỹ thuật</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="section-padding bg-surface text-center px-margin-mobile">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-6">Sẵn sàng cho dự án tiếp theo của bạn?</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-10">Liên hệ ngay để nhận tư vấn giải pháp setup toàn diện và báo giá chi tiết từ đội ngũ chuyên gia của Tain Ka.</p>
+<a class="inline-block bg-primary text-on-primary px-10 py-5 rounded-xl font-label-md text-label-md hover:scale-105 transition-transform shadow-xl" href="{{DATA:SCREEN:SCREEN_24}}">
+            Bắt đầu ngay hôm nay
+        </a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-20 px-margin-mobile md:px-margin-desktop bg-surface-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto">
+<div class="md:col-span-1 space-y-6">
+<img alt="Tain Ka Logo" class="h-12 w-auto grayscale brightness-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2PEqAMiwJsk2dZuwa0RNF4wzZ5kBn7VDv9tZo_cWY-PbHlKGqPNcrJivEmNmhgWdSIOYYlU4h2CSuTmZ4dVpVGwf2zxh2_8VfmbcePJRksuiFkJ8RA0VTj0nVw9tlVdAO-7V3WIWWhgcCzMr5MYLPSyoHsGb494JqE37i86tE1MDPvBoaUXfKZBMIGzvcn-MNJiP10SOL76UOryKAolq48PohthEQJK4Pim0SxxMdjpcLaHGwfArSt1avJJisCHqM0AYy0hzgwdIV"/>
+<p class="font-body-md text-body-md text-secondary">Đối tác tin cậy trong lĩnh vực thi công, setup và quản lý vận hành dịch vụ F&amp;B chuyên nghiệp.</p>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-label-md font-bold text-on-surface">Công ty</h6>
+<ul class="space-y-2"><li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Về chúng tôi</a></li><li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Dự án</a></li><li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Dịch vụ Setup</a></li><li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_24}}">Liên hệ</a></li></ul>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-label-md font-bold text-on-surface">Tài liệu</h6>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Operations Guide</a></li>
+<li><a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors" href="#">Quality Standards</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-label-md font-bold text-on-surface">Kết nối</h6>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-secondary hover:bg-primary-container hover:text-on-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-secondary hover:bg-primary-container hover:text-on-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+<p class="font-label-sm text-label-sm text-secondary pt-4">© 2026 Tain Ka. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Simple entrance animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.tonal-layer-1, .tonal-layer-2').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            
+            setTimeout(() => {
+                const rect = el.getBoundingClientRect();
+                if(rect.top < window.innerHeight) {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }
+            }, 100);
+
+            observer.observe(el);
+        });
+    });
+
+    // Manual Scroll Reveal Fallback
+    window.addEventListener('scroll', () => {
+        document.querySelectorAll('.tonal-layer-1, .tonal-layer-2').forEach(el => {
+            const rect = el.getBoundingClientRect();
+            if(rect.top < window.innerHeight * 0.9) {
+                el.style.opacity = '1';
+                el.style.transform = 'translateY(0)';
+            }
+        });
+    });
+</script>
+</body></html>

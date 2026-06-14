@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tain Ka - Quản trị Dữ liệu Khách hàng</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#f28b82",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#e4e2e2",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-primary-container": "#6d2420",
+                    "on-primary-fixed": "#3f0204",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "background": "#f9f9f9",
+                    "primary": "#98443e",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "inverse-primary": "#ffb3ac",
+                    "surface-bright": "#f9f9f9",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#e2e2e2",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "on-secondary-container": "#616363",
+                    "on-secondary-fixed-variant": "#454747",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-on-surface": "#f1f1f1",
+                    "tertiary": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "primary-fixed": "#ffdad6",
+                    "on-tertiary-container": "#3d3d3d",
+                    "secondary": "#5d5f5f",
+                    "outline-variant": "#dbc1be",
+                    "surface": "#f9f9f9",
+                    "secondary-container": "#dfe0e0",
+                    "on-error-container": "#93000a",
+                    "on-surface": "#1a1c1c",
+                    "surface-tint": "#98443e",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "surface-container": "#eeeeee",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-container": "#a8a7a7",
+                    "on-background": "#1a1c1c",
+                    "on-surface-variant": "#554240",
+                    "outline": "#887270",
+                    "on-primary-fixed-variant": "#7a2e29",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "surface-container-low": "#f3f3f3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "margin-tablet": "32px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f9f9f9; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .soft-card { box-shadow: 0px 4px 20px rgba(0,0,0,0.04); }
+        .side-nav-active { box-shadow: inset 4px 0 0 0 #98443e; }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-low dark:bg-on-background py-8 px-4 flex flex-col shadow-sm z-50">
+<div class="mb-10 px-4">
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">Tain Ka</h1>
+<p class="font-body-md text-label-sm text-secondary opacity-70">Data Portal</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-primary font-bold border-r-4 border-primary bg-primary-container/10 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:text-primary hover:bg-primary-container/5 transition-all rounded-xl group" href="#">
+<span class="material-symbols-outlined transition-colors group-hover:text-primary" data-icon="group">group</span>
+<span class="font-body-md">Leads</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:text-primary hover:bg-primary-container/5 transition-all rounded-xl group" href="#">
+<span class="material-symbols-outlined transition-colors group-hover:text-primary" data-icon="sync">sync</span>
+<span class="font-body-md">Sync Status</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:text-primary hover:bg-primary-container/5 transition-all rounded-xl group" href="#">
+<span class="material-symbols-outlined transition-colors group-hover:text-primary" data-icon="settings">settings</span>
+<span class="font-body-md">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:text-primary hover:bg-primary-container/5 transition-all rounded-xl group" href="#">
+<span class="material-symbols-outlined transition-colors group-hover:text-primary" data-icon="bar_chart">bar_chart</span>
+<span class="font-body-md">Reports</span>
+</a>
+</nav>
+<button class="mt-auto mx-4 bg-primary text-white font-label-md py-3 rounded-xl flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-[20px]" data-icon="file_download">file_download</span>
+            Export Data
+        </button>
+</aside>
+<!-- Top App Bar -->
+<header class="fixed top-0 right-0 left-64 h-20 bg-surface/80 glass-nav z-40 flex justify-between items-center px-8">
+<div class="flex items-center gap-4">
+<h2 class="font-headline-md text-headline-md text-primary">Quản trị Dữ liệu Khách hàng</h2>
+<span class="flex items-center gap-1.5 px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold border border-green-200">
+<span class="material-symbols-outlined text-[14px]" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+                SECURE SSL
+            </span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-secondary opacity-50" data-icon="search">search</span>
+<input class="bg-surface-container border-none rounded-xl pl-10 pr-4 py-2 w-64 text-sm focus:ring-2 focus:ring-primary-container transition-all" placeholder="Tìm kiếm khách hàng..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors relative">
+<span class="material-symbols-outlined text-secondary" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+<div class="flex items-center gap-3 border-l border-outline-variant pl-6">
+<div class="text-right">
+<p class="font-label-md text-on-surface">Admin Tain Ka</p>
+<p class="text-[11px] text-secondary">Administrator</p>
+</div>
+<img alt="Profile" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPYxR_ojPkSdjjob2_qzBS9miuqJ11mKWR5wTSY9dmSCOL1c3MPLCFeM2kLnCP_xpFjYfj_8oxCf9yHsJxG83oemOLO4hwoufgnHYoymavwZBB3jcJghH5t6vQ8ciHc6zdtR8pYd2BQCzVpr6C8Mr4BlzIZdoS_9o-ru2S6fKCCz9YxZp8_lYvh68jLKicewYs40BCn7m6ZiADjCGEg_lonGcda0q00xWrz4c_RGU7q_jbddL6zottzBj6mhtfcwscKuknG85m2wYf"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-28 px-8 pb-12 min-h-screen">
+<!-- Stats & Sync Section -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+<!-- Sync Status Card -->
+<div class="lg:col-span-2 bg-white p-8 rounded-xl soft-card flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-[#e8f0fe] rounded-2xl flex items-center justify-center">
+<!-- Custom Google Sheets Icon Replacement -->
+<span class="material-symbols-outlined text-[#1a73e8] text-[40px]" data-icon="table_chart">table_chart</span>
+</div>
+<div>
+<h3 class="font-headline-md text-xl mb-1 text-on-surface">Đã liên kết với Google Sheets</h3>
+<p class="text-secondary font-body-md text-sm">Tự động đồng bộ mỗi 5 phút. Lần cuối: Hôm nay, 14:20</p>
+</div>
+</div>
+<button class="bg-primary text-white px-8 py-3 rounded-xl font-label-md flex items-center gap-2 hover:scale-[1.02] active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-[20px]" data-icon="sync">sync</span>
+                    Đồng bộ ngay
+                </button>
+</div>
+<!-- Total Leads Card -->
+<div class="bg-white p-8 rounded-xl soft-card">
+<p class="text-secondary font-label-md uppercase tracking-wider text-xs mb-2">Tổng số khách hàng</p>
+<div class="flex items-end justify-between">
+<h4 class="font-display text-4xl text-primary">1,284</h4>
+<span class="text-green-600 font-bold text-sm mb-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                        +12%
+                    </span>
+</div>
+<div class="mt-4 w-full bg-surface-container rounded-full h-1.5">
+<div class="bg-primary h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</section>
+<!-- Customer Database Table Section -->
+<section class="bg-white rounded-xl soft-card overflow-hidden">
+<div class="p-8 border-b border-surface-container flex flex-wrap items-center justify-between gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="database">database</span>
+<h3 class="font-headline-md text-xl">Cơ sở dữ liệu khách hàng</h3>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex bg-surface-container p-1 rounded-xl">
+<button class="px-4 py-2 text-sm font-label-md bg-white text-primary rounded-lg shadow-sm">Tất cả</button>
+<button class="px-4 py-2 text-sm font-label-md text-secondary hover:text-primary transition-colors">Tháng này</button>
+<button class="px-4 py-2 text-sm font-label-md text-secondary hover:text-primary transition-colors">Tuần này</button>
+</div>
+<button class="flex items-center gap-2 px-4 py-2.5 border border-outline-variant rounded-xl text-sm font-label-md text-secondary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="filter_list">filter_list</span>
+                        Lọc theo ngày
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2.5 border border-outline-variant rounded-xl text-sm font-label-md text-secondary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="ios_share">ios_share</span>
+                        Xuất Excel
+                    </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-secondary uppercase text-[11px] font-bold tracking-widest">
+<th class="px-8 py-5">Họ tên</th>
+<th class="px-6 py-5">Số điện thoại</th>
+<th class="px-6 py-5">Doanh nghiệp</th>
+<th class="px-6 py-5">Chức vụ</th>
+<th class="px-6 py-5">Ghi chú</th>
+<th class="px-8 py-5 text-right">Hành động</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-md text-sm">
+<!-- Entry 1 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed-dim text-on-primary-fixed-variant flex items-center justify-center font-bold text-xs">NL</div>
+<span class="font-bold text-on-surface">Nguyễn Văn Linh</span>
+</div>
+</td>
+<td class="px-6 py-6 font-mono text-secondary">090 123 4567</td>
+<td class="px-6 py-6 text-on-surface-variant">TechNexus Solutions</td>
+<td class="px-6 py-6"><span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[12px]">Giám đốc IT</span></td>
+<td class="px-6 py-6 text-secondary italic">Cần tư vấn gói Premium...</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Entry 2 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-bold text-xs">TH</div>
+<span class="font-bold text-on-surface">Trần Thu Hà</span>
+</div>
+</td>
+<td class="px-6 py-6 font-mono text-secondary">098 765 4321</td>
+<td class="px-6 py-6 text-on-surface-variant">Green Design Agency</td>
+<td class="px-6 py-6"><span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[12px]">Project Manager</span></td>
+<td class="px-6 py-6 text-secondary italic">—</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Entry 3 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-xs">PQ</div>
+<span class="font-bold text-on-surface">Phạm Minh Quân</span>
+</div>
+</td>
+<td class="px-6 py-6 font-mono text-secondary">091 222 3344</td>
+<td class="px-6 py-6 text-on-surface-variant">LogiTrans Co.</td>
+<td class="px-6 py-6"><span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[12px]">CEO</span></td>
+<td class="px-6 py-6 text-secondary italic">Đặt lịch họp thứ 2 tuần sau</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Entry 4 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-bold text-xs">LY</div>
+<span class="font-bold text-on-surface">Lê Hoàng Yến</span>
+</div>
+</td>
+<td class="px-6 py-6 font-mono text-secondary">093 444 5566</td>
+<td class="px-6 py-6 text-on-surface-variant">Freelancer</td>
+<td class="px-6 py-6"><span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[12px]">Graphic Designer</span></td>
+<td class="px-6 py-6 text-secondary italic">Quan tâm workshop...</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Entry 5 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed-dim text-on-primary-fixed-variant flex items-center justify-center font-bold text-xs">DT</div>
+<span class="font-bold text-on-surface">Dương Anh Tuấn</span>
+</div>
+</td>
+<td class="px-6 py-6 font-mono text-secondary">097 111 8899</td>
+<td class="px-6 py-6 text-on-surface-variant">VN Future Star</td>
+<td class="px-6 py-6"><span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[12px]">Founder</span></td>
+<td class="px-6 py-6 text-secondary italic">—</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-6 border-t border-surface-container flex items-center justify-between">
+<p class="text-xs font-label-md text-secondary">Hiển thị 1 - 5 của 1,284 khách hàng</p>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-xl border border-outline-variant flex items-center justify-center text-secondary hover:bg-surface-container transition-colors disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center text-xs font-bold">1</button>
+<button class="w-10 h-10 rounded-xl border border-outline-variant flex items-center justify-center text-secondary text-xs font-bold hover:bg-surface-container transition-colors">2</button>
+<button class="w-10 h-10 rounded-xl border border-outline-variant flex items-center justify-center text-secondary text-xs font-bold hover:bg-surface-container transition-colors">3</button>
+<button class="w-10 h-10 rounded-xl border border-outline-variant flex items-center justify-center text-secondary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Security Banner -->
+<footer class="mt-12 flex flex-col md:flex-row items-center justify-between gap-6 py-8 border-t border-outline-variant/30">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<p class="font-bold text-sm text-on-surface">Dữ liệu được bảo vệ 256-bit AES</p>
+<p class="text-xs text-secondary">Tất cả dữ liệu khách hàng đều được mã hóa và tuân thủ quy định bảo mật GDPR.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 opacity-40">
+<img class="h-8 grayscale" data-alt="Minimalist SSL secure badge logo showing a lock icon in a sleek digital metallic finish. The lighting is soft and corporate, perfectly matching a professional data portal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd2hHUSfAE1f7Jg-BwcQHsV446PiuRw93Ycu7A4z2ZJd1KDgxWc3roKljsuIkUWpYQwA-5_lMVipgPKduxhM8TPmauHTfMMTQ3s-NeLmHidG6gze7FuW30i-3BDVE9f4OUMrpBiTJvq7cxK0VmjFneqmEGdK-W6qGE_QF5PK_UoQnb6Zyi6PRjucp95JC86avhPerm5OQfM4jrXcbfBGwW9mzsQ6yl3fTcN5NKxzEHUTI9YKCuTZD8OqP_JEapv8-zzXU86W3_8slr"/>
+<img class="h-8 grayscale" data-alt="Minimalist Google Cloud partner logo with clean lines and flat design. The image reflects technological stability and secure integration with global data standards, presented in a high-key soft lighting background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwB6faNnkAWJYz40m-IO2qf_Widvo2pbH8M0eVoEg4zbV70e1pXmFojI1NIxVUx7qKjUt1qSpnIcSDG8tn5Lj2lo3T3ebVqPPQjhGnE7I9ya1Whm4Ih0J4hLG64J3Rgjoi14TspdQHOPJdPLJcpH3pOmWTpYnWtZVqkFkJsf73jXPCVBdW_B_BNkWc0Jpb4wB0Kj3SUQPGJpU-2nF5vyXAheR-G4oXuNR9EL23zlSo7llfTP_C4CjK5xZJPTqdbXnVVikeVUjVR5W5"/>
+</div>
+</footer>
+</main>
+<!-- Micro-interaction Scripts -->
+<script>
+        // Simple search filter simulation
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            const rows = document.querySelectorAll('tbody tr');
+            rows.forEach(row => {
+                const text = row.innerText.toLowerCase();
+                row.style.display = text.includes(term) ? '' : 'none';
+            });
+        });
+
+        // Sync button animation
+        const syncBtn = document.querySelector('button:contains("Đồng bộ ngay")');
+        // Since we can't use :contains in vanilla, we target by text content
+        document.querySelectorAll('button').forEach(btn => {
+            if(btn.innerText.includes('Đồng bộ ngay')) {
+                btn.addEventListener('click', () => {
+                    const icon = btn.querySelector('.material-symbols-outlined');
+                    icon.classList.add('animate-spin');
+                    btn.innerHTML = `<span class="material-symbols-outlined text-[20px] animate-spin">sync</span> Đang đồng bộ...`;
+                    btn.disabled = true;
+                    btn.style.opacity = '0.7';
+                    
+                    setTimeout(() => {
+                        icon.classList.remove('animate-spin');
+                        btn.innerHTML = `<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span> Hoàn tất`;
+                        btn.classList.replace('bg-primary', 'bg-green-600');
+                        
+                        setTimeout(() => {
+                            btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">sync</span> Đồng bộ ngay`;
+                            btn.classList.replace('bg-green-600', 'bg-primary');
+                            btn.disabled = false;
+                            btn.style.opacity = '1';
+                        }, 2000);
+                    }, 1500);
+                });
+            }
+        });
+    </script>
+</body></html>
